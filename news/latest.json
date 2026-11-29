@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-11-28T18:13:10.296006Z",
+  "generatedAt": "2026-11-29T18:40:02.085922Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "3f87c15ccfcf07c1",
+        "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-29T18:27:05Z",
+        "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+        "excerpt": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "72ed4f0f1ae9231e",
+        "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+        "source": "Decrypt",
+        "publishedAt": "2026-11-29T17:01:02Z",
+        "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+        "excerpt": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "a136ac017b646cbe",
+        "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-29T12:43:57Z",
+        "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+        "excerpt": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "368575f5d547d824",
+        "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-29T10:38:00Z",
+        "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain",
+        "excerpt": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "616054a601b7226e",
+        "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-28T19:06:11Z",
+        "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+        "excerpt": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
       {
         "id": "3c79ad2c7d818807",
         "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
@@ -1707,69 +1767,21 @@
           "Blockchain",
           "Security"
         ]
-      },
-      {
-        "id": "7950a3501835a735",
-        "title": "Binance Sets Aside $6.34B to Cover Hack Losses, CEO Says 'Your Assets Are Safe'",
-        "source": "Decrypt",
-        "publishedAt": "2026-10-30T16:34:21Z",
-        "url": "https://decrypt.co/382237/binance-sets-aside-6-34b-to-cover-hack-losses-ceo-says-your-assets-are-safe",
-        "excerpt": "Richard Teng said the attacker used a self-destruct mechanism and an EIP-7702 delegation that bypassed Binance's normal approval controls.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "ae4c01e46a458909",
-        "title": "Binance uncovers wider breach in $6.3 billion exploit, targets Sunday withdrawal restart",
-        "source": "CoinDesk",
-        "publishedAt": "2026-10-30T16:31:17Z",
-        "url": "https://www.coindesk.com/tech/2026/10/30/binance-uncovers-wider-breach-in-usd6-3-billion-exploit-targets-sunday-withdrawal-restart",
-        "excerpt": "CEO Richard Teng said hackers erased evidence and bypassed security checks. Binance plans to publish its proof of reserves Monday.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "a4490db66e7dc89f",
-        "title": "Elon Musk, CZ Trade Blows Over SpaceX Shares After $6.4B Binance Hack",
-        "source": "Decrypt",
-        "publishedAt": "2026-10-30T16:25:06Z",
-        "url": "https://decrypt.co/382236/elon-musk-cz-trade-blows-spacex-shares-binance-hack",
-        "excerpt": "After Musk appeared to mock Binance’s $6.3 billion hack, CZ reminded him that the exchange’s $500 million bet on his Twitter takeover is now worth over $1 billion in SpaceX shares.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "8309bc3da1c43c77",
-        "title": "Bitcoin risks worst October in 12 years as tech sell-off spreads to gold",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-10-30T16:06:28Z",
-        "url": "https://cointelegraph.com/markets/bitcoin-risks-worst-october-in-12-years-as-tech-sell-off-spreads-to-gold",
-        "excerpt": "Bitcoin circled $77,000 as crypto markets navigated US stock-market downside, while the gold price fell to its lowest in a year.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "021657962a15ad06",
-        "title": "What is EIP-7702? The Ethereum Upgrade Behind the $6.4B Binance Hack",
-        "source": "Decrypt",
-        "publishedAt": "2026-10-30T14:17:34Z",
-        "url": "https://decrypt.co/resources/what-is-eip-7702-the-ethereum-upgrade-behind-the-6-4b-binance-hack",
-        "excerpt": "EIP-7702 lets ordinary Ethereum wallets run smart contract code, enabling batched and sponsored transactions. Here's how it works.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "2a8741beb8da484b",
+        "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-29T13:18:00Z",
+        "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts",
+        "excerpt": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
       {
         "id": "b75c6793cf9b6411",
         "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
@@ -2905,42 +2917,6 @@
         "publishedAt": "2026-10-30T19:01:58Z",
         "url": "https://cointelegraph.com/news/tethers-excess-reserves-nearly-double-to-8b-as-q3-profit-hits-15b",
         "excerpt": "The stablecoin issuer’s US Treasury holdings are comparable to those of major foreign holders, while its Bitcoin reserves were valued at $8.37 billion at the end of September.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "4a14c3aa9c681d46",
-        "title": "Binance hack bites India's largest crypto exchange as it curbs futures trading",
-        "source": "CoinDesk",
-        "publishedAt": "2026-10-30T05:43:07Z",
-        "url": "https://www.coindesk.com/markets/2026/10/30/coindcx-halts-new-crypto-futures-bets-as-binance-incident-disrupts-liquidity",
-        "excerpt": "CoinDCX has restricted new futures positions after Binance’s security incident disrupted a key liquidity provider. Deposits, withdrawals and customer funds remain unaffected, the exchange said.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "a204ac0c37cd8d6f",
-        "title": "Binance hack could accelerate shift to DEXs: Standard Chartered",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-10-30T03:47:01Z",
-        "url": "https://cointelegraph.com/news/binance-hack-could-accelerate-shift-to-dexs-standard-chartered",
-        "excerpt": "Standard Chartered’s Geoffrey Kendrick said the breach could accelerate a shift toward decentralized trading and strengthen his case for Uniswap’s UNI token reaching $100 by 2030.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "624d1195d9d95dd6",
-        "title": "Binance Hacker Hunts for Exit Ramps as DeFi Exchanges Pause Markets",
-        "source": "Decrypt",
-        "publishedAt": "2026-10-29T22:57:48Z",
-        "url": "https://decrypt.co/382194/binance-hack-exit-ramps-defi-exchange-ethereum",
-        "excerpt": "Etherscan records show wallets tied to the suspected Binance hack swapping freezable stablecoins for Ethereum on decentralized exchanges.",
         "tags": [
           "DeFi",
           "Stablecoins"

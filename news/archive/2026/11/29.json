@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-11-29T18:40:02.085922Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "3f87c15ccfcf07c1",
+        "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-29T18:27:05Z",
+        "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+        "excerpt": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "72ed4f0f1ae9231e",
+        "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+        "source": "Decrypt",
+        "publishedAt": "2026-11-29T17:01:02Z",
+        "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+        "excerpt": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "a136ac017b646cbe",
+        "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-29T12:43:57Z",
+        "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+        "excerpt": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "368575f5d547d824",
+        "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-29T10:38:00Z",
+        "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain",
+        "excerpt": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "616054a601b7226e",
+        "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-28T19:06:11Z",
+        "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+        "excerpt": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-29T13:22:00Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "2a8741beb8da484b",
+        "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-29T13:18:00Z",
+        "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts",
+        "excerpt": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "b75c6793cf9b6411",
+        "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+        "source": "Decrypt",
+        "publishedAt": "2026-11-28T17:01:02Z",
+        "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+        "excerpt": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "4b2fcb6e57982c1b",
+        "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-27T21:15:29Z",
+        "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf",
+        "excerpt": "The addition comes as US spot investment products tracking Hyperliquid’s native token reach $266.5 million in assets under management.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "d50f127b3c7724f6",
+        "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-27T12:39:54Z",
+        "url": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027",
+        "excerpt": "Brazil’s stock exchange is working with six major financial institutions on a real-backed stablecoin that could launch as early as the first quarter of 2027.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
