@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-11-30T23:21:06.961533Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "96be974422196567",
+        "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+        "source": "Decrypt",
+        "publishedAt": "2026-11-30T22:46:03Z",
+        "url": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+        "excerpt": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "6d2f3510c0f407ae",
+        "title": "Mercado Bitcoin restores more trading services after $49M hack",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-30T22:37:43Z",
+        "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack",
+        "excerpt": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "2a75976c88a42abb",
+        "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+        "source": "Decrypt",
+        "publishedAt": "2026-11-30T22:19:34Z",
+        "url": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+        "excerpt": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "0dcf9ef0a91dc7b8",
+        "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-30T21:08:37Z",
+        "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters",
+        "excerpt": "Anthropic is reportedly preparing to disclose findings on post-quantum cryptography as the company delays training its next AI model.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "d25cbafffd96cc9b",
+        "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-30T20:38:01Z",
+        "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+        "excerpt": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-30T22:54:35Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "b546800e3c2defd0",
+        "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-30T22:42:35Z",
+        "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time",
+        "excerpt": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "d4b1211374947382",
+        "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-30T22:16:24Z",
+        "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+        "excerpt": "The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by Sky co-founder Rune Christensen’s company to the stUSDS lending pool.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "dd6d4cf33e711012",
+        "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-30T16:47:12Z",
+        "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+        "excerpt": "About $69 million will repay founder Rune Christensen’s stUSDS debt, which helped freeze withdrawals, while $34 million clears a separate Sky Foundation loan.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "2c667bc3144a9250",
+        "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-30T15:08:11Z",
+        "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+        "excerpt": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}

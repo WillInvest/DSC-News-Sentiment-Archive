@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-11-29T18:40:02.085922Z",
+  "generatedAt": "2026-11-30T23:21:06.961533Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "96be974422196567",
+        "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+        "source": "Decrypt",
+        "publishedAt": "2026-11-30T22:46:03Z",
+        "url": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+        "excerpt": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "6d2f3510c0f407ae",
+        "title": "Mercado Bitcoin restores more trading services after $49M hack",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-30T22:37:43Z",
+        "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack",
+        "excerpt": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "2a75976c88a42abb",
+        "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+        "source": "Decrypt",
+        "publishedAt": "2026-11-30T22:19:34Z",
+        "url": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+        "excerpt": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "0dcf9ef0a91dc7b8",
+        "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-30T21:08:37Z",
+        "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters",
+        "excerpt": "Anthropic is reportedly preparing to disclose findings on post-quantum cryptography as the company delays training its next AI model.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "d25cbafffd96cc9b",
+        "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-30T20:38:01Z",
+        "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+        "excerpt": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
       {
         "id": "3f87c15ccfcf07c1",
         "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
@@ -1695,81 +1755,57 @@
           "Blockchain",
           "Security"
         ]
-      },
-      {
-        "id": "6cdb220c053e8d3b",
-        "title": "Bitcoin's white paper turns 18, and small businesses are still paying for the bailouts it answered",
-        "source": "CoinDesk",
-        "publishedAt": "2026-10-31T18:00:00Z",
-        "url": "https://www.coindesk.com/opinion/2026/10/31/bitcoin-s-white-paper-turns-18-and-small-businesses-are-still-paying-for-the-bailouts-it-answered",
-        "excerpt": "Eighteen years after Satoshi published the Bitcoin white paper, business owners are still covering the cost of a system built on bailouts, and they can protect part of their surplus by keeping it in bitcoin, argues Onramp CEO Michael Tanguma.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "ba06d5755558fe67",
-        "title": "Bitcoin held up better than expected after Binance hack, Strive CEO says",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-10-31T15:26:46Z",
-        "url": "https://cointelegraph.com/markets/bitcoin-binance-hack-strive-ceo",
-        "excerpt": "Strive CEO Matt Cole says the Binance hack has not changed his long-term case for Bitcoin, but cautions it is too early to call a market bottom.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "7f2bd890a17dfc27",
-        "title": "Binance Hack: Everything You Need to Know About the Biggest Crypto Heist in History",
-        "source": "Decrypt",
-        "publishedAt": "2026-10-31T15:01:02Z",
-        "url": "https://decrypt.co/382306/binance-hack-everything-you-need-to-know",
-        "excerpt": "Attackers tied to North Korea drained roughly $6.4 billion from the world’s largest crypto exchange. Here’s what we know about how it happened, who’s behind it, and what comes next.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "fa0105810af94593",
-        "title": "Bitcoin turns 18: Has the original rebel grown up?",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-10-31T14:27:52Z",
-        "url": "https://cointelegraph.com/magazine/bitcoin-turns-18-has-the-original-rebel-grown-up",
-        "excerpt": "In typical Bitcoin style, the number one cryptocurrency turns 18 today, amid AI-driven security threats, quantum fears and the biggest exchange hack in crypto history.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "11ee33b8cfc9b1c6",
-        "title": "As big bitcoin miners chase AI profits, individuals get another shot at the rewards",
-        "source": "CoinDesk",
-        "publishedAt": "2026-10-31T14:00:00Z",
-        "url": "https://www.coindesk.com/tech/2026/10/31/as-big-bitcoin-miners-chase-ai-profits-individuals-get-another-shot-at-the-rewards",
-        "excerpt": "Several companies offer access to bitcoin mining without the hassle of running equipment, but high costs and the 2028 reward halving make profits uncertain.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "250a48b2671c9fd8",
-        "title": "Why AI Models Cheat: Reward Hacking, Explained",
-        "source": "Decrypt",
-        "publishedAt": "2026-10-31T13:01:03Z",
-        "url": "https://decrypt.co/382274/why-ai-models-cheat-reward-hacking-explained",
-        "excerpt": "From boat-racing bots to OpenAI models inside Hugging Face, here's how AI reward hacking works and why it matters.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "b546800e3c2defd0",
+        "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-30T22:42:35Z",
+        "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time",
+        "excerpt": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "d4b1211374947382",
+        "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-30T22:16:24Z",
+        "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+        "excerpt": "The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by Sky co-founder Rune Christensen’s company to the stUSDS lending pool.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "dd6d4cf33e711012",
+        "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-30T16:47:12Z",
+        "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+        "excerpt": "About $69 million will repay founder Rune Christensen’s stUSDS debt, which helped freeze withdrawals, while $34 million clears a separate Sky Foundation loan.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "2c667bc3144a9250",
+        "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-30T15:08:11Z",
+        "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+        "excerpt": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
       {
         "id": "2a8741beb8da484b",
         "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
@@ -2884,42 +2920,6 @@
         "tags": [
           "DeFi",
           "Markets"
-        ]
-      },
-      {
-        "id": "4a9490112282d75f",
-        "title": "Institutions embrace crypto staking despite shrinking yields",
-        "source": "CoinDesk",
-        "publishedAt": "2026-10-31T15:00:00Z",
-        "url": "https://www.coindesk.com/business/2026/10/26/institutions-embrace-crypto-staking-despite-shrinking-yields",
-        "excerpt": "Easier access and growing familiarity are encouraging investors to stake their tokens, while falling rewards and withdrawal delays test the economics.",
-        "tags": [
-          "DeFi",
-          "Lending"
-        ]
-      },
-      {
-        "id": "026155680b5f66ef",
-        "title": "Binance hackers raced to move billions before it could be frozen",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-10-30T22:00:00Z",
-        "url": "https://cointelegraph.com/magazine/binance-hackers-raced-to-move-billions-before-could-be-frozen",
-        "excerpt": "Attackers raced to convert stolen stablecoins into crypto that issuers could not freeze as industry players like Tether and Circle moved to immobilize billions of dollars in assets.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "e3bad903e45a2346",
-        "title": "Tether’s excess reserves nearly double to $8B as Q3 profit hits $1.5B",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-10-30T19:01:58Z",
-        "url": "https://cointelegraph.com/news/tethers-excess-reserves-nearly-double-to-8b-as-q3-profit-hits-15b",
-        "excerpt": "The stablecoin issuer’s US Treasury holdings are comparable to those of major foreign holders, while its Bitcoin reserves were valued at $8.37 billion at the end of September.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
         ]
       }
     ]
