@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-02T07:54:17.134640Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "441b227ff2c836cc",
+        "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-02T07:03:17Z",
+        "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+        "excerpt": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "c53ca4c3e8914587",
+        "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-02T05:16:57Z",
+        "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+        "excerpt": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "bbc950e62d6d890e",
+        "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-02T04:49:30Z",
+        "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+        "excerpt": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "2c1fa9ea90086b5b",
+        "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-01T22:21:42Z",
+        "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+        "excerpt": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "8d80052b2f9d3ced",
+        "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-01T19:36:03Z",
+        "url": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+        "excerpt": "Canadian authorities may temporarily shut down public services to patch security vulnerabilities as investigators assess the damage from suspected AI-assisted cyberattacks.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-02T06:00:00Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "e62063e395bcbed6",
+        "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-02T04:39:13Z",
+        "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+        "excerpt": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "6542839139bec9a7",
+        "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-01T22:25:41Z",
+        "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
+        "excerpt": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "dde73f881a6583fd",
+        "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-01T16:50:53Z",
+        "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+        "excerpt": "World Liberty Financial said it repaid all debt secured by its WLFI token and withdrew all WLFI collateral from the Dolomite lending pool without selling any of the tokens.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "840a3f13d90da618",
+        "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-01T15:06:18Z",
+        "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+        "excerpt": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
