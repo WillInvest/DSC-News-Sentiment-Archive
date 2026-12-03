@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-03T12:32:15.724356Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "ea355492d38964e5",
+        "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-03T12:10:56Z",
+        "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+        "excerpt": "Zcash developers say their new quantum-resistant signature system can approve transactions on a hardware wallet in just 24 seconds, compared with nearly 11 minutes for an existing alternative. They aim to bring it to the network within weeks, as U.S.…",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "576df0cd195f7aa2",
+        "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-03T12:02:13Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk",
+        "excerpt": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "f935adc4b6857b90",
+        "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-03T11:48:26Z",
+        "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+        "excerpt": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "25a9042b79a9e39c",
+        "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-03T11:28:20Z",
+        "url": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
+        "excerpt": "The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "7169acb7e2452a6c",
+        "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-03T10:27:34Z",
+        "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+        "excerpt": "Prominent industry participants such as Hunter Beast and Bit Paynet said they sold some of their BTC holdings.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-03T06:00:00Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "68897516e554a2fd",
+        "title": "Cash is getting tight again and the Dollar Index is rallying",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-03T03:30:30Z",
+        "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+        "excerpt": "Cash is getting harder to borrow in U.S. money markets, pushing short-term funding costs higher and lifting the dollar.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "1869fc776c166caf",
+        "title": "Why Coinbase took its stablecoin rewards case to the Fed",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-02T20:18:37Z",
+        "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed",
+        "excerpt": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "02eb6900a2b1ce9d",
+        "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-02T17:06:03Z",
+        "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
+        "excerpt": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "1a99e69d12fe673c",
+        "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-02T16:00:00Z",
+        "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+        "excerpt": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators should ask before…",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
