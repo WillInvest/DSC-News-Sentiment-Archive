@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-04T18:59:51.825853Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "d999e77a2945f9fc",
+        "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-04T18:44:59Z",
+        "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+        "excerpt": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "455d2358a4158f92",
+        "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-04T18:15:47Z",
+        "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+        "excerpt": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "1d45864946722b49",
+        "title": "CFTC sets out public-interest test for prediction markets",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-04T17:48:49Z",
+        "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
+        "excerpt": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "43fe654c4170c22c",
+        "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-04T17:36:03Z",
+        "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+        "excerpt": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "a19cec46457a464d",
+        "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-04T17:11:04Z",
+        "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+        "excerpt": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-04T13:27:41Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "54b5547b706c19fc",
+        "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-04T09:41:21Z",
+        "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+        "excerpt": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "ba24ed0f36b72e1a",
+        "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-03T21:09:19Z",
+        "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+        "excerpt": "Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "9adb92d0f3a37016",
+        "title": "Who gets paid when stablecoins reach Jamaica?",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-03T17:21:49Z",
+        "url": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica",
+        "excerpt": "Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to the exchange rate and the fee to cash out.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "5a70a1a30550a353",
+        "title": "Sky co-founder resigns as foundation director after liquidity crunch",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-03T14:19:39Z",
+        "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
+        "excerpt": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      }
+    ]
+  }
+}
