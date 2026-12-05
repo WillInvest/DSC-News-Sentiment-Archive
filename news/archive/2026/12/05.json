@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-05T18:44:50.984711Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "df850ebc70aefc17",
+        "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-05T17:56:00Z",
+        "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+        "excerpt": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "864bc128797694f1",
+        "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-05T16:01:02Z",
+        "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+        "excerpt": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "68c51a4a013f901a",
+        "title": "Binance announces post-quantum upgrade for blockchain security",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-05T14:23:00Z",
+        "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
+        "excerpt": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "74940196654a7553",
+        "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-05T14:01:04Z",
+        "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+        "excerpt": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "29b5090e64f9ea0e",
+        "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-05T10:23:00Z",
+        "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
+        "excerpt": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-05T14:31:00Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "c14f84d72b26aff6",
+        "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-05T13:00:00Z",
+        "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+        "excerpt": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "fec9aa3e082fc022",
+        "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-05T02:11:09Z",
+        "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+        "excerpt": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "907e0c2c3a75e36e",
+        "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-04T22:06:02Z",
+        "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+        "excerpt": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "54b5547b706c19fc",
+        "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-04T09:41:21Z",
+        "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+        "excerpt": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      }
+    ]
+  }
+}
