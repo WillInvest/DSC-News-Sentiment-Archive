@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-06T18:42:21.422602Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "7ec88a6e5b704f84",
+        "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-06T16:31:23Z",
+        "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+        "excerpt": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "6a0a95c414befcec",
+        "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-06T16:01:03Z",
+        "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+        "excerpt": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "6a4f7497a4f5b6e8",
+        "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-06T15:18:20Z",
+        "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+        "excerpt": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "10e7cd1201fdde55",
+        "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-06T11:37:58Z",
+        "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+        "excerpt": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "8264cfb8de38d42f",
+        "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-06T10:40:00Z",
+        "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters",
+        "excerpt": "Regulations went into effect last December to address concerns about children’s health.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-06T14:20:00Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "8e269897f72db7d4",
+        "title": "France’s DeFi liability proposal could leave platforms paying",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-06T14:00:00Z",
+        "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying",
+        "excerpt": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "c14f84d72b26aff6",
+        "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-05T13:00:00Z",
+        "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+        "excerpt": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "fec9aa3e082fc022",
+        "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-05T02:11:09Z",
+        "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+        "excerpt": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "907e0c2c3a75e36e",
+        "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-04T22:06:02Z",
+        "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+        "excerpt": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      }
+    ]
+  }
+}
