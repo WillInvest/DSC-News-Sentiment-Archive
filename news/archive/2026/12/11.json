@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-11T03:20:42.786524Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "e430b4627ebdedb6",
+        "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-11T02:43:27Z",
+        "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade",
+        "excerpt": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "51387f118337db80",
+        "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-11T00:55:47Z",
+        "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading",
+        "excerpt": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "19740039c76fd80e",
+        "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-11T00:11:47Z",
+        "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
+        "excerpt": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "b0e6525ef27bd232",
+        "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-10T23:16:48Z",
+        "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express",
+        "excerpt": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "365605efb488be49",
+        "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-10T22:16:03Z",
+        "url": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
+        "excerpt": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator's prompts.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-10T21:51:43Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "62053cd821e51463",
+        "title": "US regulators push ahead with crypto rules before Democrats take control",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-10T21:14:54Z",
+        "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+        "excerpt": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "13901858ce59a0a8",
+        "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-10T16:25:10Z",
+        "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+        "excerpt": "With the FDIC's vote to approve a final rule to govern stablecoin issuers, it joins the OCC and awaits the Federal Reserve.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "44f69340276f01dc",
+        "title": "Selling everything is not a security plan",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-10T15:13:14Z",
+        "url": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
+        "excerpt": "The math has a weakness. The remedy is a migration, built so the cryptography can be swapped again, argues Horizen Labs co-founder and CEO Rob Viglione.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "6e25de16fe0d9943",
+        "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-10T11:11:15Z",
+        "url": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto",
+        "excerpt": "Bitwise and CoinShares analysts say longer US stock trading hours cannot match crypto’s settlement speeds, weekend access and onchain liquidity.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      }
+    ]
+  }
+}
