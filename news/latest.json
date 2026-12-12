@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-11T03:20:42.786524Z",
+  "generatedAt": "2026-12-12T03:17:23.682543Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "e5a7901cbefb41b7",
+        "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-11T21:32:38Z",
+        "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network",
+        "excerpt": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "4d8dca1beecd6189",
+        "title": "Ledger finds 7 more apps affected by private key vulnerability",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-11T19:59:39Z",
+        "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin",
+        "excerpt": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "9b319fba55181f40",
+        "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-11T17:43:44Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
+        "excerpt": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "69e9bf66c93d40cd",
+        "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-11T17:05:44Z",
+        "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+        "excerpt": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "f152ff51007c17dd",
+        "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-11T15:54:34Z",
+        "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+        "excerpt": "CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and what it could mean for the future of money.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
       {
         "id": "e430b4627ebdedb6",
         "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
@@ -1683,69 +1743,33 @@
           "Blockchain",
           "Infrastructure"
         ]
-      },
-      {
-        "id": "48b8f79147828ebf",
-        "title": "What Are Solana Privacy Rings? Inside Helius’ Privacy Protocol for Solana",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-11T17:09:18Z",
-        "url": "https://decrypt.co/resources/what-are-solana-privacy-rings-inside-helius-privacy-protocol-for-solana",
-        "excerpt": "Solana Privacy Rings encrypt balances and transfer amounts without leaving Solana. Here's how they work, and how they compare.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "fdd86b321f7e7c40",
-        "title": "A High-Severity Bug Could Have Stalled Bitcoin Mining—Bitcoin Core Has a Fix",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-11T16:58:57Z",
-        "url": "https://decrypt.co/383044/bitcoin-core-patches-bug-could-have-stalled-btc-mining",
-        "excerpt": "Three bugs—spanning denial-of-service and privacy issues rather than coin theft—have all been patched, with the most serious capable of halting a miner’s ability to build new blocks.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "fee6ee80fe914607",
-        "title": "OKX-ICE Tokenized Stock Venue Sets Launch, Turning to Crypto Companies After Big Tech Opts Out",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-11T16:14:01Z",
-        "url": "https://decrypt.co/383040/okx-ice-tokenized-stock-venue-sets-launch-crypto-companies-big-tech-opts-out",
-        "excerpt": "OKXICE will open its tokenized securities venue Nov. 23 with more than 70 assets, led by crypto companies like Coinbase, Circle, Robinhood and Strategy, after 67 companies objected to having their shares listed.",
-        "tags": [
-          "Blockchain",
-          "Policy"
-        ]
-      },
-      {
-        "id": "968396fc2b32fc6f",
-        "title": "Bitcoin Covenants Part 5: MATT and OP_CHECKCONTRACTVERIFY — How Bitcoin could carry state across transactions",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-11T13:26:18Z",
-        "url": "https://cointelegraph.com/research/bitcoin-covenants-part-5-matt-op-ccv",
-        "excerpt": "OP_CCV embeds contract state directly into Taproot output keys and enforces valid state transitions onchain. This makes it possible to achieve stateful contracts and compact fraud proofs.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "97669dee3c034bd0",
-        "title": "OKXICE to debut tokenized stock trading with Strategy, Coinbase, Circle this month",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-11T13:00:00Z",
-        "url": "https://www.coindesk.com/business/2026/11/10/okxice-to-debut-tokenized-stock-trading-with-strategy-coinbase-circle-this-month",
-        "excerpt": "After initial issuer pushback, the blockchain venue is set to start trading on Nov. 23 and said will list over 70 assets, including Strategy’s common and preferred shares and 59 of Direxion's ETFs.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "c34ddf04d9547cee",
+        "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-11T15:24:33Z",
+        "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+        "excerpt": "Perps are changing how markets work, and their adoption is accelerating.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "c8cea577fed7af49",
+        "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-11T05:50:37Z",
+        "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+        "excerpt": "Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed hikes. ZEC led losses among majors with a 7% drop, while ether lost about 2%.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
       {
         "id": "62053cd821e51463",
         "title": "US regulators push ahead with crypto rules before Democrats take control",
@@ -2857,54 +2881,6 @@
         "publishedAt": "2026-11-12T14:01:02Z",
         "url": "https://decrypt.co/383096/sofi-brings-bank-issued-stablecoin-polygon-payments-stack",
         "excerpt": "SoFiUSD, the first stablecoin from a U.S. national bank, is now live on Polygon Open Money Stack alongside Ethereum and Solana.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "32624fb0ca4ce33f",
-        "title": "Bitcoin hovers near $74K as stocks rise despite US bond yield rebound",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-11T16:26:00Z",
-        "url": "https://cointelegraph.com/markets/bitcoin-74k-stocks-us-bond-yield-inflation-cpi",
-        "excerpt": "Bitcoin traded in a narrow range as investors bought the dip in tech stocks and US bond yields climbed on high CPI inflation data.",
-        "tags": [
-          "DeFi",
-          "Lending"
-        ]
-      },
-      {
-        "id": "4a5ecd1ecfdcf670",
-        "title": "Crypto Long & Short: The GENIUS Act’s guarantees don’t cover DeFi lending",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-11T16:00:45Z",
-        "url": "https://www.coindesk.com/coindesk-indices/2026/11/11/crypto-long-and-short-the-genius-act-s-guarantees-don-t-cover-defi-lending",
-        "excerpt": "Institutions weighing DeFi lending tend to ask which markets are safest. Mike Hathaway and Joseph Quintilian of Ajna argue the better question is who can change a loan’s terms after the money is lent, and why a fully backed stablecoin offers no protection…",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "ddb9a748318a6c67",
-        "title": "Deutsche Bank launches crypto custody for companies and institutions",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-11T14:02:18Z",
-        "url": "https://cointelegraph.com/news/deutsche-bank-debuts-digital-asset-custody-services-eu",
-        "excerpt": "Clients can store and transfer Bitcoin, Ether and select stablecoins through the bank, which manages their wallets and private keys.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "816509db0cd8f3a0",
-        "title": "Paraguay bank collapse shows stablecoins can offer a lifeline... of sorts",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-11T13:30:00Z",
-        "url": "https://cointelegraph.com/magazine/paraguay-bank-collapse-shows-stablecoins-can-offer-a-lifeline-of-sorts",
-        "excerpt": "Ueno’s collapse exposed the fragility of digital banking in Paraguay, as customers scrambled for access to their money and stablecoins offered a lifeline.",
         "tags": [
           "DeFi",
           "Stablecoins"

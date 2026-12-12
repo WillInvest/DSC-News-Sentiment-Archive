@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-12T03:17:23.682543Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "e5a7901cbefb41b7",
+        "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-11T21:32:38Z",
+        "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network",
+        "excerpt": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "4d8dca1beecd6189",
+        "title": "Ledger finds 7 more apps affected by private key vulnerability",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-11T19:59:39Z",
+        "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin",
+        "excerpt": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "9b319fba55181f40",
+        "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-11T17:43:44Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
+        "excerpt": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "69e9bf66c93d40cd",
+        "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-11T17:05:44Z",
+        "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+        "excerpt": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "f152ff51007c17dd",
+        "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-11T15:54:34Z",
+        "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+        "excerpt": "CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and what it could mean for the future of money.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-11T21:57:21Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "c34ddf04d9547cee",
+        "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-11T15:24:33Z",
+        "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+        "excerpt": "Perps are changing how markets work, and their adoption is accelerating.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "c8cea577fed7af49",
+        "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-11T05:50:37Z",
+        "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+        "excerpt": "Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed hikes. ZEC led losses among majors with a 7% drop, while ether lost about 2%.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "62053cd821e51463",
+        "title": "US regulators push ahead with crypto rules before Democrats take control",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-10T21:14:54Z",
+        "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+        "excerpt": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "13901858ce59a0a8",
+        "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-10T16:25:10Z",
+        "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+        "excerpt": "With the FDIC's vote to approve a final rule to govern stablecoin issuers, it joins the OCC and awaits the Federal Reserve.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
