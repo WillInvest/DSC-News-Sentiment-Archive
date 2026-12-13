@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-13T01:58:08.251558Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "8c54904836bf865a",
+        "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-12T18:55:27Z",
+        "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+        "excerpt": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "d94e2c82823a1d85",
+        "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-12T17:43:48Z",
+        "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+        "excerpt": "Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "9d75d63f9cb631cd",
+        "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-12T16:55:48Z",
+        "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+        "excerpt": "Bamboo owned the assets it bought for users, leaving them as unsecured creditors after a service provider went bust.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "e22a0e5b9b8f060a",
+        "title": "A 'Darwinian market' is coming, and Fed is the reason",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-12T15:00:00Z",
+        "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+        "excerpt": "The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk’s Omkar Godbole.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "1026e8811ab0c21f",
+        "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-12T13:38:00Z",
+        "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+        "excerpt": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "d32d484df520f747",
+        "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-12T17:16:39Z",
+        "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+        "excerpt": "The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-12T13:19:00Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "c34ddf04d9547cee",
+        "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-11T15:24:33Z",
+        "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+        "excerpt": "Perps are changing how markets work, and their adoption is accelerating.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "c8cea577fed7af49",
+        "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-11T05:50:37Z",
+        "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+        "excerpt": "Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed hikes. ZEC led losses among majors with a 7% drop, while ether lost about 2%.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "62053cd821e51463",
+        "title": "US regulators push ahead with crypto rules before Democrats take control",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-10T21:14:54Z",
+        "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+        "excerpt": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
