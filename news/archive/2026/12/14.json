@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-14T01:49:50.320403Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "b089adcd5be8d8a5",
+        "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-14T00:02:43Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain",
+        "excerpt": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "2b661c7f140869fa",
+        "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-13T23:16:27Z",
+        "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
+        "excerpt": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "f40447b285eec937",
+        "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-13T17:56:09Z",
+        "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+        "excerpt": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "282dcdfb7a511a71",
+        "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-13T17:32:11Z",
+        "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+        "excerpt": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have an edge.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "2665f82053ade421",
+        "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-13T15:31:17Z",
+        "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+        "excerpt": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcing collectors to destroy them.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-13T14:25:00Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "d32d484df520f747",
+        "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-12T17:16:39Z",
+        "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+        "excerpt": "The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "c34ddf04d9547cee",
+        "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-11T15:24:33Z",
+        "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+        "excerpt": "Perps are changing how markets work, and their adoption is accelerating.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "c8cea577fed7af49",
+        "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-11T05:50:37Z",
+        "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+        "excerpt": "Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed hikes. ZEC led losses among majors with a 7% drop, while ether lost about 2%.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "62053cd821e51463",
+        "title": "US regulators push ahead with crypto rules before Democrats take control",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-10T21:14:54Z",
+        "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+        "excerpt": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
