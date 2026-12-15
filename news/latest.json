@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-14T01:49:50.320403Z",
+  "generatedAt": "2026-12-15T07:35:00.507841Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "64e0540ff7930570",
+        "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-15T05:38:11Z",
+        "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security",
+        "excerpt": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "e5c287e0af71841f",
+        "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-15T04:42:43Z",
+        "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+        "excerpt": "Bitcoin slid below $44,000 as the dollar's continued rally signaled tighter global financial conditions.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "b1cd627d76d5051f",
+        "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-14T23:39:02Z",
+        "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers",
+        "excerpt": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "14249dd04522268e",
+        "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-14T22:36:03Z",
+        "url": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+        "excerpt": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "e4b9475794c6ba25",
+        "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-14T20:08:57Z",
+        "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
+        "excerpt": "The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
       {
         "id": "b089adcd5be8d8a5",
         "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
@@ -1659,93 +1719,57 @@
           "Blockchain",
           "Infrastructure"
         ]
-      },
-      {
-        "id": "924da266305544f8",
-        "title": "RWA protocol stUSDT winds down three years after $2.3B TVL peak",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-15T06:27:26Z",
-        "url": "https://cointelegraph.com/news/rwa-protocol-stusdt-winds-down-three-years-after-23b-tvl-peak",
-        "excerpt": "The stUSDT team did not disclose a reason for winding down the RWA protocol but assured holders that all underlying assets remain fully backed.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "0f83e2ae62b39f16",
-        "title": "Bitcoin crashes to 3-month low below $63,000 as analyst flags fourth capitulation wave",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-14T16:33:29Z",
-        "url": "https://www.coindesk.com/markets/2026/11/14/bitcoin-drifts-back-to-usd65-000-deep-value-zone-says-analyst",
-        "excerpt": "\"They are now selling at the very price they wish they had taken advantage of three months ago,\" wrote James Check.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "7d3dcc2eff814fa0",
-        "title": "Bitcoin drifts back to $65,000; 'deep value zone,' says analyst",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-14T16:33:29Z",
-        "url": "https://www.coindesk.com/markets/2026/11/14/bitcoin-drifts-back-to-usd65-000-deep-value-zone-says-analyst",
-        "excerpt": "\"They are now selling at the very price they wish they had taken advantage of three months ago,\" wrote James Check.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "b43c0b9e0cfb0156",
-        "title": "Ethereum scaling project MegaETH slashes staff by 20% as it pursues AI business",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-14T16:33:23Z",
-        "url": "https://www.coindesk.com/business/2026/11/14/ethereum-scaling-project-megaeth-slashes-staff-by-20-as-it-pursues-ai-business",
-        "excerpt": "Decentralized Finance total value locked on MegaETH dropped significantly from over $245 million to $8.8 million.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "bbabe8a63b3ee03d",
-        "title": "What Is Canton Network? The Privacy Blockchain Built for Wall Street",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-14T16:01:02Z",
-        "url": "https://decrypt.co/resources/what-is-canton-network-the-privacy-blockchain-built-for-wall-street",
-        "excerpt": "Canton Network is a privacy-enabled blockchain built for banks and tokenized assets. Here's how it works and what Canton Coin (CC) does.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "19eb282bfa93855c",
-        "title": "Britain could turn wasted Scottish wind power into bitcoin to cut its $1.3 billion grid bill",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-14T13:00:00Z",
-        "url": "https://www.coindesk.com/policy/2026/11/13/britain-could-turn-wasted-scottish-wind-power-into-bitcoin-to-cut-its-usd1-3-billion-grid-bill",
-        "excerpt": "Britain could use bitcoin mining to absorb surplus Scottish wind power and reduce payments to wind farms to halt generation, according to a Bitcoin Policy Institute report.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "9de699d1787a5b92",
-        "title": "A behind the scenes force may amplify bitcoin and ether price volatility",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-14T12:57:00Z",
-        "url": "https://www.coindesk.com/markets/2026/11/14/a-behind-the-scenes-force-may-amplify-bitcoin-and-ether-price-volatility",
-        "excerpt": "Both bitcoin and ether are trading in price ranges where market makers and dealers may add to market volatility.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "1890c7747bf4d21d",
+        "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-14T22:09:44Z",
+        "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+        "excerpt": "Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before the GENIUS Act's January 18 compliance deadline.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "615306e9e63cf936",
+        "title": "US regulator kicks off stablecoin licensing under new federal rules",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-14T21:51:41Z",
+        "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules",
+        "excerpt": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "4043d4cc6bda7442",
+        "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-14T21:27:06Z",
+        "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
+        "excerpt": "The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins through orders issued to Tether.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "2e7e51698a814117",
+        "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-14T18:00:00Z",
+        "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+        "excerpt": "The Office of the Comptroller of the Currency intends to meet a January deadline to get stablecoin oversight in place, so it's telling issuers to apply quickly for waivers.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
       {
         "id": "01b36aa9387d9d20",
         "title": "Here’s what happened in crypto today",
@@ -2764,30 +2788,6 @@
         "tags": [
           "DeFi",
           "Markets"
-        ]
-      },
-      {
-        "id": "68b1459c1cd75961",
-        "title": "XRP crashes to its lowest since November 2024 as money leaves crypto",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-15T02:50:57Z",
-        "url": "https://www.coindesk.com/markets/2026/11/15/xrp-crashes-to-its-lowest-since-november-2024-as-money-leaves-crypto",
-        "excerpt": "XRP tanked to its lowest level since November 2024 as ETF outflows and shrinking stablecoin supply add to pressure on crypto markets.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "25ccab7b20128ac5",
-        "title": "UK, Singapore, and Thailand central banks test cross-border FX settlement as stablecoins gain ground",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-14T15:00:00Z",
-        "url": "https://www.coindesk.com/policy/2026/11/14/uk-singapore-and-thailand-central-banks-test-cross-border-fx-settlement-as-stablecoins-gain-ground",
-        "excerpt": "Project Meridian FX APAC said it demonstrated how transactions can be coordinated across conventional settlement systems and those built using blockchain technology.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
         ]
       }
     ]
