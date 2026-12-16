@@ -1,81 +1,117 @@
 {
-  "generatedAt": "2026-12-16T04:43:35.447168Z",
+  "generatedAt": "2026-12-16T19:54:03.450649Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
       {
-        "id": "8b7b2c9b9177fbfd",
-        "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
+        "id": "09af0dda20cf1374",
+        "title": "For the first time in three years, bitcoin is falling harder than other coins",
         "source": "CoinDesk",
-        "publishedAt": "2026-12-16T03:20:01Z",
-        "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
-        "excerpt": "Michael Saylor's firm lowered the bitcoin price needed to match its net debt and preferred obligations by 36% since May, unwinding an earlier preferred-stock sale through common share issuance.",
+        "publishedAt": "2026-12-16T18:22:25Z",
+        "url": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+        "excerpt": "Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. Since at least mid-2024, that hasn’t happened in a sharp downturn.",
         "tags": [
           "Blockchain",
           "Infrastructure"
         ]
       },
       {
-        "id": "3bfa2f871e66c7e3",
-        "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-12-16T01:55:33Z",
-        "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says",
-        "excerpt": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
+        "id": "adc9287f777e2c43",
+        "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-16T18:19:29Z",
+        "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+        "excerpt": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
         "tags": [
           "Blockchain",
-          "Infrastructure"
+          "Security"
         ]
       },
       {
-        "id": "01b987480a72c11a",
-        "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-12-15T22:02:20Z",
-        "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy",
-        "excerpt": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "6e2f11e57767e29a",
-        "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-12-15T21:47:40Z",
-        "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
-        "excerpt": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
-        "tags": [
-          "Blockchain",
-          "Policy"
-        ]
-      },
-      {
-        "id": "29f6fb135f945896",
-        "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+        "id": "82383247edd85291",
+        "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
         "source": "CoinDesk",
-        "publishedAt": "2026-12-15T21:19:08Z",
-        "url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-        "excerpt": "Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in nonstop activity.",
+        "publishedAt": "2026-12-16T17:53:34Z",
+        "url": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
+        "excerpt": "Prosecutors plan to use the proceeds for Ukraine's defense and to compensate victims of a hacking group accused of causing over $100 million in losses.",
         "tags": [
           "Blockchain",
-          "Policy"
+          "Security"
+        ]
+      },
+      {
+        "id": "425c0d38014e034e",
+        "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-16T16:24:15Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs",
+        "excerpt": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "7c423b3c25628445",
+        "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-16T16:18:09Z",
+        "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+        "excerpt": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
         ]
       }
     ],
     "defi": [
       {
+        "id": "8eff35f82b386fa7",
+        "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-16T18:54:11Z",
+        "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
+        "excerpt": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
         "id": "01b36aa9387d9d20",
         "title": "Here’s what happened in crypto today",
         "source": "Cointelegraph",
-        "publishedAt": "2026-12-15T22:31:49Z",
+        "publishedAt": "2026-12-16T13:44:09Z",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
         "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
         "tags": [
           "DeFi",
           "Stablecoins"
+        ]
+      },
+      {
+        "id": "5f57e943957f0f31",
+        "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-16T11:05:11Z",
+        "url": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
+        "excerpt": "China's 10-year yield has hit a record low, sharply diverging from elevated U.S. yields. But that's not necessarily positive for markets.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "4e4199de2b844920",
+        "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-16T08:43:09Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo",
+        "excerpt": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+        "tags": [
+          "DeFi",
+          "Markets"
         ]
       },
       {
@@ -85,42 +121,6 @@
         "publishedAt": "2026-12-15T21:10:26Z",
         "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue",
         "excerpt": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
-        "tags": [
-          "DeFi",
-          "Lending"
-        ]
-      },
-      {
-        "id": "2fc0e5016bcccba1",
-        "title": "Bank of England lays out final terms for sterling stablecoins",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-12-15T20:44:48Z",
-        "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins",
-        "excerpt": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "ebadd78d27f57ac7",
-        "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-12-15T18:19:39Z",
-        "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys",
-        "excerpt": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "e3ee4771d3557128",
-        "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-15T17:03:53Z",
-        "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
-        "excerpt": "The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September 2025 peak.",
         "tags": [
           "DeFi",
           "Lending"

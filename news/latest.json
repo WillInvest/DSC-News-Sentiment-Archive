@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-16T04:43:35.447168Z",
+  "generatedAt": "2026-12-16T19:54:03.450649Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "09af0dda20cf1374",
+        "title": "For the first time in three years, bitcoin is falling harder than other coins",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-16T18:22:25Z",
+        "url": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+        "excerpt": "Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. Since at least mid-2024, that hasn’t happened in a sharp downturn.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "adc9287f777e2c43",
+        "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-16T18:19:29Z",
+        "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+        "excerpt": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "82383247edd85291",
+        "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-16T17:53:34Z",
+        "url": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
+        "excerpt": "Prosecutors plan to use the proceeds for Ukraine's defense and to compensate victims of a hacking group accused of causing over $100 million in losses.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "425c0d38014e034e",
+        "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-16T16:24:15Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs",
+        "excerpt": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "7c423b3c25628445",
+        "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-16T16:18:09Z",
+        "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+        "excerpt": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
       {
         "id": "8b7b2c9b9177fbfd",
         "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
@@ -1683,69 +1743,45 @@
           "Blockchain",
           "Infrastructure"
         ]
-      },
-      {
-        "id": "df3f1c095f04d9d6",
-        "title": "Nvidia turmoil tests Bitcoin miners’ AI funding plans",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-16T18:07:49Z",
-        "url": "https://cointelegraph.com/news/nvidia-turmoil-tests-bitcoin-miners-ai-funding-plans",
-        "excerpt": "Nvidia’s leadership upheaval and Texas permit restrictions sharpen the divide between miners with funded projects and those still seeking capital and approvals.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "b4e78637065a85f1",
-        "title": "Saylor’s Strategy Keeps Buying Bitcoin, Adding 'A Little Orange' Through the Dip",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-16T17:20:26Z",
-        "url": "https://decrypt.co/383347/saylor-strategy-buying-bitcoin-adding-little-orange-dip",
-        "excerpt": "The modest purchase lifted Strategy’s stash to 850,849 BTC as chairman Michael Saylor shrugged off a sharp downturn, posting that “this dip could use a little orange.”",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "4aa6d983925f0ab9",
-        "title": "Lighter suspends all withdrawals after $10.4 million crypto exploit",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-16T16:41:42Z",
-        "url": "https://www.coindesk.com/tech/2026/11/16/lighter-suspends-all-withdrawals-after-usd10-4-million-crypto-exploit",
-        "excerpt": "The decentralized exchange blamed a leaked trading API key and said its smart contracts were unaffected, while investigators traced funds to Hyperliquid.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "6ecdabf0121243a4",
-        "title": "Bitcoin price fails to hold $65K as US stocks drop further on AI nerves",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-16T16:26:52Z",
-        "url": "https://cointelegraph.com/markets/bitcoin-price-fails-to-hold-65k-us-stocks-drop-on-ai-nerves",
-        "excerpt": "Bitcoin and US equities saw pressure to start the week as traders weighed the impact of forthcoming Nvidia Q3 earnings and Anthropic’s IPO announcement.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "8f6c53062d0683c1",
-        "title": "Solana Drops 'Mainnet Beta' After Six Years: Here's What 1.0 Is All About",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-16T16:14:22Z",
-        "url": "https://decrypt.co/383322/solana-drops-mainnet-beta-after-six-years",
-        "excerpt": "Solana's 1.0 designation gives developers a common way to track network rules. Here's what it means for users and builders.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "8eff35f82b386fa7",
+        "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-16T18:54:11Z",
+        "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
+        "excerpt": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "5f57e943957f0f31",
+        "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-16T11:05:11Z",
+        "url": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
+        "excerpt": "China's 10-year yield has hit a record low, sharply diverging from elevated U.S. yields. But that's not necessarily positive for markets.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "4e4199de2b844920",
+        "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-16T08:43:09Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo",
+        "excerpt": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
       {
         "id": "deabbcef1c6cbe14",
         "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
@@ -2797,54 +2833,6 @@
         "publishedAt": "2026-11-17T12:00:55Z",
         "url": "https://www.coindesk.com/business/2026/11/17/ex-openai-researcher-fund-dumps-bitcoin-miners-cuts-iren-94-after-portfolio-slump",
         "excerpt": "The fund swapped its common stock in Bloom Energy, Nebius and SanDisk for call options, keeping its bet on AI power, computing and memory.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "7f003adac03ee2ff",
-        "title": "'Tokenization Is Not the Finish Line': Jupiter to Let Users Borrow Against Bullish Shares",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-16T17:09:28Z",
-        "url": "https://decrypt.co/383333/tokenization-is-not-the-finish-line-jupiter-to-let-users-borrow-against-bullish-shares",
-        "excerpt": "The Solana trading platform unveiled a permissioned lending market, identity passport and issuer liquidity services at Breakpoint.",
-        "tags": [
-          "DeFi",
-          "Lending"
-        ]
-      },
-      {
-        "id": "ada8abad4c82ea6d",
-        "title": "Brazil's central bank faces backlash over stablecoin money laundering remarks",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-16T15:54:11Z",
-        "url": "https://www.coindesk.com/business/2026/11/16/brazil-s-central-bank-faces-backlash-over-stablecoin-money-laundering-remarks",
-        "excerpt": "A central bank official reportedly said legitimate funds become tainted when moved into stablecoins, comparing the market to the informal \"dólar-cabo\" system.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "63eb6c893dc8089c",
-        "title": "Zelle picks Solana for ZelleUSD stablecoin and international payments",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-16T14:55:46Z",
-        "url": "https://cointelegraph.com/news/zelle-solana-zelleusd-stablecoin-international-payments",
-        "excerpt": "Zelle plans to use Solana for its ZelleUSD stablecoin and international payments, with confidential transfers designed to hide payment amounts.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "33e4377dea63b2d7",
-        "title": "Ledger Brings Clear Signing to Solana, Ending 'Blind' Signing for Jupiter Swaps",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-16T13:12:08Z",
-        "url": "https://decrypt.co/383302/ledger-brings-clear-signing-to-solana-ending-blind-signing-for-jupiter-swaps",
-        "excerpt": "The hardware wallet manufacturer says users can now read what they're approving on nine Solana apps, as it pitches its Atom device.",
         "tags": [
           "DeFi",
           "Markets"
