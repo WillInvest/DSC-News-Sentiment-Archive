@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-15T07:35:00.507841Z",
+  "generatedAt": "2026-12-16T04:43:35.447168Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "8b7b2c9b9177fbfd",
+        "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-16T03:20:01Z",
+        "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+        "excerpt": "Michael Saylor's firm lowered the bitcoin price needed to match its net debt and preferred obligations by 36% since May, unwinding an earlier preferred-stock sale through common share issuance.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "3bfa2f871e66c7e3",
+        "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-16T01:55:33Z",
+        "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says",
+        "excerpt": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "01b987480a72c11a",
+        "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-15T22:02:20Z",
+        "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy",
+        "excerpt": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "6e2f11e57767e29a",
+        "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-15T21:47:40Z",
+        "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
+        "excerpt": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "29f6fb135f945896",
+        "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-15T21:19:08Z",
+        "url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
+        "excerpt": "Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in nonstop activity.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
       {
         "id": "64e0540ff7930570",
         "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
@@ -1683,45 +1743,57 @@
           "Blockchain",
           "Infrastructure"
         ]
-      },
-      {
-        "id": "0e5ff930a5c6629c",
-        "title": "How Wall Street Is Racing to Claim the Onchain Dollar",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-15T16:01:02Z",
-        "url": "https://decrypt.co/383284/how-wall-street-racing-onchain-dollar-stablecoins",
-        "excerpt": "From Goldman and Citi’s $270 million “Project Faro” to SoFi, Anchorage, Mastercard, Visa and Circle, traditional finance is racing to claim the onchain dollar once dominated by Tether and Circle.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "4a7a9c9554405450",
-        "title": "Bitcoin ETFs Lose $2.1 Billion in November as Outflow Streak Hits Seven Days",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-15T14:01:02Z",
-        "url": "https://decrypt.co/383282/bitcoin-etfs-lose-2-1-billion-november-outflow-streak-seven-days",
-        "excerpt": "Spot Bitcoin ETFs shed $185.4 million on Friday, their seventh straight day of outflows, pushing November losses to about $2.1 billion as Bitcoin fell toward $64,000.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "9799c87716bb7a0d",
-        "title": "Bitcoin falls to four-month low near $62K as crypto selloff deepens",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-15T10:23:17Z",
-        "url": "https://cointelegraph.com/markets/bitcoin-four-month-low-62k-crypto-market-selloff",
-        "excerpt": "The global cryptocurrency market capitalization fell 4% to $2.26 trillion over 24 hours, while Ether and Solana posted double-digit weekly losses.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "deabbcef1c6cbe14",
+        "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-15T21:10:26Z",
+        "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue",
+        "excerpt": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "2fc0e5016bcccba1",
+        "title": "Bank of England lays out final terms for sterling stablecoins",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-15T20:44:48Z",
+        "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins",
+        "excerpt": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "ebadd78d27f57ac7",
+        "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-15T18:19:39Z",
+        "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys",
+        "excerpt": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "e3ee4771d3557128",
+        "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-15T17:03:53Z",
+        "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
+        "excerpt": "The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September 2025 peak.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
       {
         "id": "1890c7747bf4d21d",
         "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
@@ -2773,18 +2845,6 @@
         "publishedAt": "2026-11-16T13:12:08Z",
         "url": "https://decrypt.co/383302/ledger-brings-clear-signing-to-solana-ending-blind-signing-for-jupiter-swaps",
         "excerpt": "The hardware wallet manufacturer says users can now read what they're approving on nine Solana apps, as it pitches its Atom device.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "95cd343a17e795f2",
-        "title": "Enterprise blockchain is going to come back from the dead",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-15T14:30:00Z",
-        "url": "https://cointelegraph.com/opinion/enterprise-blockchain-come-back-from-dead",
-        "excerpt": "With scalability, privacy tools and onchain liquidity improving, businesses may finally have the infrastructure to make enterprise blockchain work.",
         "tags": [
           "DeFi",
           "Markets"
