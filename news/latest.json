@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-16T19:54:03.450649Z",
+  "generatedAt": "2026-12-17T16:29:20.740267Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "faa67b8ff5bb35a7",
+        "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-17T16:09:17Z",
+        "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+        "excerpt": "Crypto exchange KuCoin rejected the allegations that it had undermined EU sanctions and reiterated its intention to challenge the decision.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "d566ed98a74b0f08",
+        "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-17T15:27:34Z",
+        "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+        "excerpt": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "fa183db7aaeb4555",
+        "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T14:00:00Z",
+        "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+        "excerpt": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "bd9ac5fef847dd15",
+        "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T13:13:17Z",
+        "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
+        "excerpt": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "e31c31a10a24b2c2",
+        "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T12:30:46Z",
+        "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft",
+        "excerpt": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
       {
         "id": "09af0dda20cf1374",
         "title": "For the first time in three years, bitcoin is falling harder than other coins",
@@ -1707,45 +1767,33 @@
           "Blockchain",
           "Infrastructure"
         ]
-      },
-      {
-        "id": "2e3848b70557177d",
-        "title": "Bitcoin to $1M by 2030? ‘Almost certainly not,’ says Dragonfly’s Qureshi",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-17T13:30:00Z",
-        "url": "https://cointelegraph.com/magazine/bitcoin-to-1m-by-2030-almost-certainly-not-says-dragonflys-qureshi",
-        "excerpt": "Dragonfly’s Haseeb Qureshi says Bitcoin could reach $400,000 by 2030 but doubts it will return to $100,000 by year-end with the rout in AI stocks weighing on crypto.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "74dfd5249b245c5f",
-        "title": "Ethereum's Glamsterdam upgrade risks breaking up to 15,000 automated apps",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-17T13:02:56Z",
-        "url": "https://www.coindesk.com/tech/2026/11/17/ethereum-s-glamsterdam-upgrade-risks-breaking-up-to-15-000-contracts",
-        "excerpt": "In addition to that broader estimate, independent audits have uncovered hundreds of separate compatibility problems, with core developers set to reconsider the changes Thursday.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "640c020c6913da99",
-        "title": "'The Biggest Opportunity in Crypto Is Already Underway': Solana Bets Big on AI Agents",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-17T12:50:55Z",
-        "url": "https://decrypt.co/383417/the-biggest-opportunity-in-crypto-is-already-underway-solana-bets-big-on-ai-agents",
-        "excerpt": "The Solana Foundation's head of AI said agents now account for three-quarters of AI token use, and need blockchains to pay for things.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "6c14034ee1dc689c",
+        "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T08:17:35Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
+        "excerpt": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "dcbcdfa8729fbe49",
+        "title": "SEC staff says certain DeFi lending activities don’t require registration",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T00:44:15Z",
+        "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
+        "excerpt": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
       {
         "id": "8eff35f82b386fa7",
         "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
@@ -2797,42 +2845,6 @@
         "publishedAt": "2026-11-17T17:18:41Z",
         "url": "https://decrypt.co/383446/binance-hack-wallets-move-ethereum-after-two-weeks",
         "excerpt": "A wallet linked to October’s record Binance theft moved $63 million in ether, before analysts flagged a larger wave of transfers and reported Bitcoin swaps amid ongoing U.S. recovery efforts.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "6f7ba38d4b88ddbf",
-        "title": "Hong Kong, Swift test tokenized deposits as banks chase stablecoin-style speed",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-17T15:11:00Z",
-        "url": "https://www.coindesk.com/business/2026/11/17/hong-kong-swift-test-tokenized-deposits-as-banks-chase-stablecoin-style-speed",
-        "excerpt": "Hong Kong and Swift expanded their efforts to connect tokenized bank deposits across currencies, building on earlier work involving digital central bank money.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "1c084932ce41e177",
-        "title": "Revolut plans four blockchain-based funds for private markets, chair says",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-17T12:24:20Z",
-        "url": "https://cointelegraph.com/news/revolut-four-blockchain-funds-private-markets",
-        "excerpt": "Citing a looming liquidity crunch, Martin Gilbert said blockchain could help bring more liquidity to private markets.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "68e851f995705056",
-        "title": "Ex-OpenAI researcher fund dumps bitcoin miners, cuts IREN 94% after portfolio slump",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-17T12:00:55Z",
-        "url": "https://www.coindesk.com/business/2026/11/17/ex-openai-researcher-fund-dumps-bitcoin-miners-cuts-iren-94-after-portfolio-slump",
-        "excerpt": "The fund swapped its common stock in Bloom Energy, Nebius and SanDisk for call options, keeping its bet on AI power, computing and memory.",
         "tags": [
           "DeFi",
           "Markets"

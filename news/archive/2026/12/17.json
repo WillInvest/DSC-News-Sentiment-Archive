@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-17T16:29:20.740267Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "faa67b8ff5bb35a7",
+        "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-17T16:09:17Z",
+        "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+        "excerpt": "Crypto exchange KuCoin rejected the allegations that it had undermined EU sanctions and reiterated its intention to challenge the decision.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "d566ed98a74b0f08",
+        "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-17T15:27:34Z",
+        "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+        "excerpt": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "fa183db7aaeb4555",
+        "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T14:00:00Z",
+        "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+        "excerpt": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "bd9ac5fef847dd15",
+        "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T13:13:17Z",
+        "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
+        "excerpt": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "e31c31a10a24b2c2",
+        "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T12:30:46Z",
+        "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft",
+        "excerpt": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T13:20:38Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "6c14034ee1dc689c",
+        "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T08:17:35Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
+        "excerpt": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "dcbcdfa8729fbe49",
+        "title": "SEC staff says certain DeFi lending activities don’t require registration",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T00:44:15Z",
+        "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
+        "excerpt": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "8eff35f82b386fa7",
+        "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-16T18:54:11Z",
+        "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
+        "excerpt": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "4e4199de2b844920",
+        "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-16T08:43:09Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo",
+        "excerpt": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      }
+    ]
+  }
+}
