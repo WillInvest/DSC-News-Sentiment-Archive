@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-18T16:11:35.025985Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "5dc1d82762c0d251",
+        "title": "Bitget secures Dubai license for spot and margin crypto trading",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-18T14:35:31Z",
+        "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
+        "excerpt": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "17d973fe8511ca7e",
+        "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-18T13:18:36Z",
+        "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+        "excerpt": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "1f45240227c70650",
+        "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-18T12:55:58Z",
+        "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+        "excerpt": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "c8070d00ffac907c",
+        "title": "Bitcoin’s year in summary: More pain, less gain",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-18T12:22:40Z",
+        "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+        "excerpt": "Your day-ahead look for Dec. 18, 2026",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "559b244e0c0464c6",
+        "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-18T11:40:30Z",
+        "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+        "excerpt": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-18T14:43:56Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "639cc034dcbc2c52",
+        "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-18T12:00:07Z",
+        "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+        "excerpt": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "b9d1ce4785546169",
+        "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-17T22:59:41Z",
+        "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+        "excerpt": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "f100f545c481ee7d",
+        "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T21:44:08Z",
+        "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+        "excerpt": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "39a44e2ae6c86ef6",
+        "title": "Japan’s megabanks near stablecoin trading approval: Report",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T20:55:43Z",
+        "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
+        "excerpt": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}

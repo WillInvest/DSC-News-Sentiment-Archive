@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-17T16:29:20.740267Z",
+  "generatedAt": "2026-12-18T16:11:35.025985Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "5dc1d82762c0d251",
+        "title": "Bitget secures Dubai license for spot and margin crypto trading",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-18T14:35:31Z",
+        "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
+        "excerpt": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "17d973fe8511ca7e",
+        "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-18T13:18:36Z",
+        "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+        "excerpt": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "1f45240227c70650",
+        "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-18T12:55:58Z",
+        "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+        "excerpt": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "c8070d00ffac907c",
+        "title": "Bitcoin’s year in summary: More pain, less gain",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-18T12:22:40Z",
+        "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+        "excerpt": "Your day-ahead look for Dec. 18, 2026",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "559b244e0c0464c6",
+        "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-18T11:40:30Z",
+        "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+        "excerpt": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
       {
         "id": "faa67b8ff5bb35a7",
         "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
@@ -1743,33 +1803,57 @@
           "Blockchain",
           "Infrastructure"
         ]
-      },
-      {
-        "id": "b6886bad6d1e7c35",
-        "title": "Fed’s Waller cites Binance hack in warning over tokenized finance",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-17T17:39:41Z",
-        "url": "https://cointelegraph.com/news/feds-waller-cites-binance-hack-in-warning-over-tokenized-finance",
-        "excerpt": "Fed Governor Christopher Waller questioned who bears responsibility for fraud, compromised keys and failed transactions as traditional financial assets move onto blockchains.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "7f6b70aede4e2ea5",
-        "title": "Bitcoin drops 2.5% as Nvidia stock risks new 5-month lows into Q3 earnings",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-17T16:39:43Z",
-        "url": "https://cointelegraph.com/markets/bitcoin-drops-25-nvidia-stock-risks-new-5-month-low-q3-earnings",
-        "excerpt": "Bitcoin price downside sees local lows of $63,269 as Nvidia stock targets $150 as traders brace for volatility over Q3 earnings.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "639cc034dcbc2c52",
+        "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-18T12:00:07Z",
+        "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+        "excerpt": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "b9d1ce4785546169",
+        "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-17T22:59:41Z",
+        "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+        "excerpt": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "f100f545c481ee7d",
+        "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T21:44:08Z",
+        "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+        "excerpt": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "39a44e2ae6c86ef6",
+        "title": "Japan’s megabanks near stablecoin trading approval: Report",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-17T20:55:43Z",
+        "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
+        "excerpt": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
       {
         "id": "6c14034ee1dc689c",
         "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
@@ -2785,66 +2869,6 @@
         "publishedAt": "2026-11-19T05:39:06Z",
         "url": "https://www.coindesk.com/tech/2026/11/19/ethereum-block-builders-received-the-most-in-a-usd3-4-million-vault-hack-data-shows",
         "excerpt": "An automated trading bot copied the attack on K3 Capital's sBOLD vault, taking more than half the funds and paying most of its proceeds to get its transactions processed first.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "0ccaaa33b96f75cd",
-        "title": "Crypto Long & Short: Crypto exchanges shouldn’t double as the vault",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-18T16:02:54Z",
-        "url": "https://www.coindesk.com/coindesk-indices/2026/11/18/crypto-long-and-short-crypto-exchanges-shouldn-t-double-as-the-vault",
-        "excerpt": "A single breach moved billions out of Binance in minutes, exposing how much client money sits with the venue that trades it. Darren Jordan of Komainu argues institutions should keep trading and custody separate, as traditional markets have for decades, and…",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "7b8ae10d49e0de22",
-        "title": "Bitcoin Covenants Part 6: FE Covenants — Enforcing covenants through cryptographically restricted signing keys",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-18T14:04:50Z",
-        "url": "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys",
-        "excerpt": "FE covenants encode spending constraints into the signing key, so only transactions that satisfy a predefined condition can be signed.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "c5bc0d6f959fdcbe",
-        "title": "Bitcoin drops as Nvidia earnings report drives stock index futures higher",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-18T11:42:52Z",
-        "url": "https://www.coindesk.com/markets/2026/11/18/bitcoin-drops-as-nvidia-earnings-report-drives-stock-index-futures-higher",
-        "excerpt": "Bitcoin (BTC) is down 1.1% since midnight UTC at around $64,100, failing to keep pace with rising stock index futures after Nvidia beat earnings.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "cf35974de7f548c3",
-        "title": "Scattered Spider Hacker Sentenced to 6 Years Over $11.6M in Stolen Crypto",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-18T10:17:17Z",
-        "url": "https://decrypt.co/383522/scattered-spider-hacker-sentenced-to-6-years-over-11-6m-in-stolen-crypto",
-        "excerpt": "Scotland's Tyler Buchanan is the last of five defendants sentenced in a phishing and SIM-swapping scheme that targeted crypto holders.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "1f9b3caebb77ea37",
-        "title": "Binance Hack Wallets Move $137 Million in Ethereum After Two Weeks of Silence",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-17T17:18:41Z",
-        "url": "https://decrypt.co/383446/binance-hack-wallets-move-ethereum-after-two-weeks",
-        "excerpt": "A wallet linked to October’s record Binance theft moved $63 million in ether, before analysts flagged a larger wave of transfers and reported Bitcoin swaps amid ongoing U.S. recovery efforts.",
         "tags": [
           "DeFi",
           "Markets"
