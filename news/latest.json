@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-18T16:11:35.025985Z",
+  "generatedAt": "2026-12-19T15:27:04.644329Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "180cd6fc57365578",
+        "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-19T15:01:03Z",
+        "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+        "excerpt": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "0eb48f79a4542e7c",
+        "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-19T15:00:00Z",
+        "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+        "excerpt": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "91cef285c35cfea8",
+        "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-19T13:00:00Z",
+        "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+        "excerpt": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "4ba035b2276027fb",
+        "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-19T12:39:00Z",
+        "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+        "excerpt": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "cac406960f8dc517",
+        "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-18T21:31:21Z",
+        "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
+        "excerpt": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
       {
         "id": "5dc1d82762c0d251",
         "title": "Bitget secures Dubai license for spot and margin crypto trading",
@@ -1743,69 +1803,21 @@
           "Blockchain",
           "Policy"
         ]
-      },
-      {
-        "id": "7995cb9314264929",
-        "title": "Bitcoin Miners Are Selling Their Stacks to Fund the AI Boom",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-18T18:46:03Z",
-        "url": "https://decrypt.co/383568/bitcoin-miners-selling-fund-ai-boom",
-        "excerpt": "MARA sold 13,597 BTC after September and Riot sold 20,264 BTC through September to fund debt repayment and AI data center buildouts, as Glassnode flagged the pair as the main sellers among Bitcoin treasury firms.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "c2d693e8aada8538",
-        "title": "MARA prices $185M debt offering after $1.1B Bitcoin sale",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-18T18:27:52Z",
-        "url": "https://cointelegraph.com/markets/mara-long-ridge-debt-offering-bitcoin-sales",
-        "excerpt": "The Bitcoin miner is taking on new debt to finance its AI infrastructure expansion, with the Long Ridge acquisition adding nearly $69 million in annual interest costs.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "4de9c918816fc258",
-        "title": "Fed's Waller Calls for 50-Basis-Point Rate Hike, Says Tokenized Finance Still Needs Traditional Banks",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-18T18:16:02Z",
-        "url": "https://decrypt.co/383566/fed-waller-50-basis-point-rate-hike-tokenized-finance-banks",
-        "excerpt": "Christopher Waller says stubborn inflation may warrant a bigger December rate hike, while a separate speech outlined why blockchain-based payments still need traditional settlement systems and stronger safeguards to scale.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "4fadd2627fbb4ba2",
-        "title": "A $1.5 billion crypto startup is taking on Hyperliquid with a Wall Street playbook",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-18T17:22:03Z",
-        "url": "https://www.coindesk.com/business/2026/11/18/a-usd1-5-billion-crypto-startup-is-taking-on-hyperliquid-with-a-wall-street-playbook",
-        "excerpt": "Variational and its investors are betting that the future of onchain trading will look more like a traditional brokerage than a crypto exchange.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "2eb2c7bb29aa6f75",
-        "title": "$25M Ethereum MEV acquittal tests criminal enforcement limits",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-18T17:05:04Z",
-        "url": "https://cointelegraph.com/news/25m-ethereum-mev-acquittal-tests-criminal-enforcement-limits",
-        "excerpt": "BlackRock’s staked Ether ETF earns a cut of what traders pay for priority on Ethereum, the acquittal left the legal risk to that income unresolved.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "28f8970bddab744b",
+        "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-18T20:49:01Z",
+        "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
+        "excerpt": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
       {
         "id": "639cc034dcbc2c52",
         "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
@@ -2824,54 +2836,6 @@
         "tags": [
           "DeFi",
           "Lending"
-        ]
-      },
-      {
-        "id": "21b41e8fa7fd89fb",
-        "title": "Ethereum’s new DeFi security tool raises questions over censorship",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-19T13:30:00Z",
-        "url": "https://cointelegraph.com/magazine/ethereums-new-defi-security-tool-raises-questions-over-censorship",
-        "excerpt": "Phylax’s system lets decentralized protocols block potentially harmful transactions, but raises questions about potential censorship and Ethereum’s concentrated builder market.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "443d09baabee7885",
-        "title": "GTA VI publisher racks up nearly 3x Nvidia’s tokenized stock volume",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-19T12:33:46Z",
-        "url": "https://cointelegraph.com/news/gta-vi-launch-tokenized-ttwo-trade-triple-nvidia",
-        "excerpt": "Tokenized Take-Two shares drew $249.5 million in DEX volume Wednesday, nearly three times the $88.1 million for tokenized Nvidia shares.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "2e421bf68b5eaa8c",
-        "title": "North Korean hackers used Sky's stablecoin system, putting billions at freeze risk",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-19T11:30:00Z",
-        "url": "https://www.coindesk.com/business/2026/11/19/north-korean-hackers-used-sky-s-stablecoin-system-putting-billions-at-freeze-risk",
-        "excerpt": "Blockchain investigation traced $518 million in illicit-linked activity, including the 2025 Bybit hack, through a key reserve backing DAI and USDS tokens, putting Sky's institutional finance ambitions and open design on collision course.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "358e2ec891660624",
-        "title": "Ethereum block builders received the most in a $3.4 million vault hack, data shows",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-19T05:39:06Z",
-        "url": "https://www.coindesk.com/tech/2026/11/19/ethereum-block-builders-received-the-most-in-a-usd3-4-million-vault-hack-data-shows",
-        "excerpt": "An automated trading bot copied the attack on K3 Capital's sBOLD vault, taking more than half the funds and paying most of its proceeds to get its transactions processed first.",
-        "tags": [
-          "DeFi",
-          "Markets"
         ]
       }
     ]
