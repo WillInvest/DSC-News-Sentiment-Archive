@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-20T15:40:12.663562Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "6ad91933750c2273",
+        "title": "How the fight against financial crime is helping criminals",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-20T14:00:00Z",
+        "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
+        "excerpt": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "2275bb4fd7af659a",
+        "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-20T09:05:00Z",
+        "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
+        "excerpt": "Developers have scheduled two upgrades for the Hegótá fork next year",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "180cd6fc57365578",
+        "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-19T15:01:03Z",
+        "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+        "excerpt": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "0eb48f79a4542e7c",
+        "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-19T15:00:00Z",
+        "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+        "excerpt": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "91cef285c35cfea8",
+        "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-19T13:00:00Z",
+        "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+        "excerpt": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "34fd84a2fc6ba57a",
+        "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-20T15:01:04Z",
+        "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+        "excerpt": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-20T12:15:00Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "28f8970bddab744b",
+        "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-18T20:49:01Z",
+        "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
+        "excerpt": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "639cc034dcbc2c52",
+        "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-18T12:00:07Z",
+        "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+        "excerpt": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "b9d1ce4785546169",
+        "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-17T22:59:41Z",
+        "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+        "excerpt": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      }
+    ]
+  }
+}
