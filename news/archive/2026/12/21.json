@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-21T19:46:58.096683Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "10e8159598518948",
+        "title": "Top 10 Best-Performing Crypto Assets of 2026",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-21T19:01:03Z",
+        "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+        "excerpt": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "a4b42229d2a27586",
+        "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-21T18:26:41Z",
+        "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses",
+        "excerpt": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "83bd0730acf71fd9",
+        "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-21T17:42:56Z",
+        "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
+        "excerpt": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "9e5e889c37b1a329",
+        "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-21T16:48:15Z",
+        "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges",
+        "excerpt": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "e4be60b55d035c14",
+        "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-21T16:45:59Z",
+        "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+        "excerpt": "The Ethereum treasury's 76-week ether buying spree is over, Lee confirmed to CoinDesk.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-21T14:08:40Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "173732cef652b2a0",
+        "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-21T12:14:52Z",
+        "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
+        "excerpt": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "fe0d188d0800c6b1",
+        "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-21T10:37:09Z",
+        "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+        "excerpt": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "801f95bd2ed9ed81",
+        "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-21T09:18:10Z",
+        "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+        "excerpt": "The Nasdaq 100 and S&P 500 indexes surged last week, yet bitcoin slipped 2%. Institutional withdrawals and options market mechanics explain the divergence.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "34fd84a2fc6ba57a",
+        "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-20T15:01:04Z",
+        "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+        "excerpt": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
