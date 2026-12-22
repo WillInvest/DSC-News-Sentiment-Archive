@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-22T17:30:53.504559Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "1e90ab9ca8d1890b",
+        "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-22T17:15:35Z",
+        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "excerpt": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "fd4fcdfd3ccfc3d8",
+        "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-22T16:39:20Z",
+        "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+        "excerpt": "The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "050dd249bf28a716",
+        "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-22T16:01:02Z",
+        "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+        "excerpt": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "7b656a6d9b353256",
+        "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-22T15:18:13Z",
+        "url": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+        "excerpt": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "b069a75072e0562f",
+        "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-22T13:06:49Z",
+        "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+        "excerpt": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "2a97516a83d114cd",
+        "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-22T16:28:39Z",
+        "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+        "excerpt": "The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-22T13:37:09Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "0c8e4fb1ffd55a1c",
+        "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-22T13:32:19Z",
+        "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
+        "excerpt": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "5aabb11a202aafec",
+        "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-22T12:23:21Z",
+        "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+        "excerpt": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "9e8340f629427549",
+        "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-22T09:32:09Z",
+        "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+        "excerpt": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
