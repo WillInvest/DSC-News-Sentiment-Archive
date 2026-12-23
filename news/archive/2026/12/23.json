@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-23T17:12:33.071324Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "d09a5163578dfdb2",
+        "title": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-23T12:56:21Z",
+        "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+        "excerpt": "Crypto was giving back much of its Tuesday gains as the Fed remains on track to further tighten monetary policy in early 2027.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "62d6c1c01f9e20f7",
+        "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-23T12:30:44Z",
+        "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+        "excerpt": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "9053583c9408bda0",
+        "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-23T12:09:01Z",
+        "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+        "excerpt": "Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "4bd52206196e2c00",
+        "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-23T11:46:08Z",
+        "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
+        "excerpt": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "ffae7f108b273711",
+        "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-23T11:05:30Z",
+        "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+        "excerpt": "Options positioning on Deribit shows caution prevailing after a bruising fourth-quarter slide.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "de118dbc56aeeeea",
+        "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-23T14:34:13Z",
+        "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+        "excerpt": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "90a25c3daf5bba75",
+        "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-23T09:00:17Z",
+        "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
+        "excerpt": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-23T05:57:22Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "b9c93c67178f1153",
+        "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-22T19:09:44Z",
+        "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act",
+        "excerpt": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "2a97516a83d114cd",
+        "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-22T16:28:39Z",
+        "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+        "excerpt": "The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
