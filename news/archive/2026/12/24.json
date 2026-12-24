@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-24T17:13:10.781652Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "6c41c91fd33350d4",
+        "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-24T16:26:00Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+        "excerpt": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "223f2499b5e8629d",
+        "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-24T16:01:02Z",
+        "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+        "excerpt": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "4121b1465dc8e6dc",
+        "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-24T13:17:43Z",
+        "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+        "excerpt": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "5b41fe675c7bf43f",
+        "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-24T12:24:16Z",
+        "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+        "excerpt": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "2013995d18f4bcae",
+        "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-24T09:08:08Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
+        "excerpt": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-24T13:25:01Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "7663cd2aaea3b3c8",
+        "title": "US Treasury finalizes rules for state oversight of stablecoins",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-24T10:56:22Z",
+        "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+        "excerpt": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "e900533c48cfe728",
+        "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-24T05:28:15Z",
+        "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+        "excerpt": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 at the end of September, and still owes a DeFi lender about $7.4 million against…",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "ed79ab177e791c23",
+        "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-24T04:27:05Z",
+        "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
+        "excerpt": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "da40a427a2d4f219",
+        "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-23T17:14:51Z",
+        "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
+        "excerpt": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
