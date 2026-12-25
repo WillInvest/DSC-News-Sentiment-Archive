@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-25T17:12:11.341049Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "ebf3dcc61c6ef780",
+        "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-25T17:00:00Z",
+        "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+        "excerpt": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choose.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "c426e7c83ad15ef0",
+        "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-25T16:04:58Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+        "excerpt": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "af415e1ac6fdcdc5",
+        "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-25T16:01:04Z",
+        "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+        "excerpt": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "21e534b02f3b067b",
+        "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-25T14:24:30Z",
+        "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+        "excerpt": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "f956251405dc10a8",
+        "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-25T13:31:41Z",
+        "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+        "excerpt": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "2041e4b0214897b3",
+        "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-25T15:00:00Z",
+        "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+        "excerpt": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-25T13:33:38Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "7663cd2aaea3b3c8",
+        "title": "US Treasury finalizes rules for state oversight of stablecoins",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-24T10:56:22Z",
+        "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+        "excerpt": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "e900533c48cfe728",
+        "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-24T05:28:15Z",
+        "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+        "excerpt": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 at the end of September, and still owes a DeFi lender about $7.4 million against…",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "ed79ab177e791c23",
+        "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-24T04:27:05Z",
+        "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
+        "excerpt": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}

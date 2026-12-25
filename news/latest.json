@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-24T17:13:10.781652Z",
+  "generatedAt": "2026-12-25T17:12:11.341049Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "ebf3dcc61c6ef780",
+        "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-25T17:00:00Z",
+        "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+        "excerpt": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choose.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "c426e7c83ad15ef0",
+        "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-25T16:04:58Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+        "excerpt": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "af415e1ac6fdcdc5",
+        "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-25T16:01:04Z",
+        "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+        "excerpt": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "21e534b02f3b067b",
+        "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-25T14:24:30Z",
+        "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+        "excerpt": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "f956251405dc10a8",
+        "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-25T13:31:41Z",
+        "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+        "excerpt": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
       {
         "id": "6c41c91fd33350d4",
         "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
@@ -1695,81 +1755,21 @@
           "Blockchain",
           "Infrastructure"
         ]
-      },
-      {
-        "id": "6e812b812df29f76",
-        "title": "Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-25T16:52:50Z",
-        "url": "https://decrypt.co/383967/bitcoin-sinks-inflation-trump-tariffs-ai-selloff",
-        "excerpt": "Bitcoin fell below $58,000 as stronger U.S. growth, accelerating inflation and proposed tariffs coincided with a renewed AI stock selloff and bets on higher interest rates in December and beyond.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "3baa1e1a4ab9a72f",
-        "title": "Ethereum Foundation Says AI Is a More Urgent Threat Than Quantum Computing",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-24T20:36:02Z",
-        "url": "https://decrypt.co/383927/ethereum-foundation-ai-more-urgent-threat-quantum-computing",
-        "excerpt": "The Ethereum Foundation has doubled its protocol security team and is prioritizing a cryptographic overhaul as advances in AI threaten the mathematical assumptions that keep billions in crypto safe.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "a9bfd10e9a423984",
-        "title": "Bitcoin sell-off driven by weak demand, forced liquidations: 21Shares",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-24T19:44:23Z",
-        "url": "https://cointelegraph.com/news/bitcoin-selloff-weak-demand-forced-liquidations-21shares",
-        "excerpt": "The crypto asset manager warned that Bitcoin’s downturn could persist amid weak investor demand, while forecasting an uneven recovery across crypto sectors.",
-        "tags": [
-          "Blockchain",
-          "Policy"
-        ]
-      },
-      {
-        "id": "0f90377a0562450b",
-        "title": "Bitcoin Losses Are the Worst Since FTX. Is the Bottom Near?",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-24T19:35:32Z",
-        "url": "https://decrypt.co/383909/bitcoin-losses-worst-since-ftx-is-bottom-near",
-        "excerpt": "Bitcoin slipped below $60,000 as realized losses nearly doubled in a week. Glassnode says the sell-off resembles past market bottoms, but another drop to $53,200 could be in the cards.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "df735f20a3474da0",
-        "title": "Coldcard reveals how Bitcoin wallet flaw went undetected for over 5 years",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-24T19:04:26Z",
-        "url": "https://cointelegraph.com/news/coldcard-how-security-reviews-missed-bitcoin-wallet-flaw-years",
-        "excerpt": "Coldcard maker Coinkite explained why years of security checks failed to catch the flaw and said it has yet to decide on compensation for affected customers.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "695ab368f80e46b4",
-        "title": "Ansem Meme Coin Crashes After $2.57 Million Wallet Drain, Bullpen Confirms Security Breach",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-24T17:43:03Z",
-        "url": "https://decrypt.co/383889/ansem-meme-coin-crashes-wallet-drain-bullpen-security-breach",
-        "excerpt": "Bullpen identified unauthorized transfers from as many as 19 early accounts after millions moved from wallets linked to Ansem.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "2041e4b0214897b3",
+        "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-25T15:00:00Z",
+        "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+        "excerpt": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
       {
         "id": "7663cd2aaea3b3c8",
         "title": "US Treasury finalizes rules for state oversight of stablecoins",
@@ -2740,90 +2740,6 @@
         "tags": [
           "DeFi",
           "Markets"
-        ]
-      },
-      {
-        "id": "7fc2594c8f2d0270",
-        "title": "Ukraine Passes Law to Legalize and Tax Its Crypto Market From July 2027",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-25T16:07:35Z",
-        "url": "https://decrypt.co/383962/ukraine-passes-law-to-legalize-and-tax-its-crypto-market-from-july-2027",
-        "excerpt": "The law taxes crypto profits at 18% plus a 5% military levy, cuts the rate for older holdings and puts stablecoins under the central bank.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "41353078294499a3",
-        "title": "EU bank watchdog seeks European Commission rules for crypto firms offering DeFi lending",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-25T16:02:31Z",
-        "url": "https://www.coindesk.com/policy/2026/11/25/eu-bank-watchdog-seeks-european-commission-rules-for-crypto-firms-offering-defi-lending",
-        "excerpt": "The EBA renewed its call for the commission to propose rules for crypto firms granting client access to DeFi, particularly lending protocols.",
-        "tags": [
-          "DeFi",
-          "Lending"
-        ]
-      },
-      {
-        "id": "ab86010ef45916be",
-        "title": "Ether, DeFi fall twice as hard as bitcoin as equities selloff resumes",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-25T11:57:50Z",
-        "url": "https://www.coindesk.com/markets/2026/11/25/ether-defi-fall-twice-as-hard-as-bitcoin-as-equities-selloff-resumes",
-        "excerpt": "Bitcoin (BTC) is down 1.2% since midnight UTC as the stock selloff resumes, with ether (ETH) and DeFi tokens falling about twice as far.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "de86b5589e209f82",
-        "title": "Japan’s SBI, SMFG launch Solana venture for stablecoins, tokenization",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-25T11:49:54Z",
-        "url": "https://cointelegraph.com/news/sbi-smfg-solana-global-stablecoin-tokenization",
-        "excerpt": "SBI Solana Global plans to develop stablecoin payment infrastructure, explore AI agent micropayments and tokenize financial assets.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "c8eef1ef5c9db19b",
-        "title": "What the CFTC’s New Crypto Reserves Guidance Actually Allows—And What It Doesn’t",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-24T18:55:27Z",
-        "url": "https://decrypt.co/383906/cftc-new-crypto-reserves-guidance-actually-allows-what-it-doesnt",
-        "excerpt": "Staff guidance lets swap venues and clearinghouses count Bitcoin, Ethereum, and stablecoins toward their 12-month operating-cost buffer. Here's the catch.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "7a2cb72b2832a96d",
-        "title": "Wall Street and Crypto Are in 'Extreme Fear'. What's Spooking Investors?",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-24T18:16:02Z",
-        "url": "https://decrypt.co/383898/wall-street-crypto-extreme-whats-spooking-investors",
-        "excerpt": "Fear and Greed indexes are flashing extreme fear across stocks and crypto as Nvidia’s relief rally fades, Bitcoin falls below $60,000, and investors brace for higher interest rates",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "9b9caee7ef241d59",
-        "title": "BlackRock launches tokenized money market fund accepting stablecoins in Hong Kong",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-24T18:07:22Z",
-        "url": "https://cointelegraph.com/news/blackrock-launches-tokenized-money-market-fund-stablecoins-hong-kong",
-        "excerpt": "The tokenized fund launched with approximately $100 million in assets, with Standard Chartered and Ant International participating as seed investors.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
         ]
       }
     ]
