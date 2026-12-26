@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-25T17:12:11.341049Z",
+  "generatedAt": "2026-12-26T16:17:04.731703Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "c4ed1b349a0b157c",
+        "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-26T12:30:00Z",
+        "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+        "excerpt": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats it.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "c4ae8b732491429f",
+        "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-26T02:00:00Z",
+        "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+        "excerpt": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in northern Hokkaido.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "84ec3688fed330a7",
+        "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-25T21:50:46Z",
+        "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+        "excerpt": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "26952717b78c06fb",
+        "title": "The 10 Most-Hyped Crypto Projects of 2026",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-25T18:01:02Z",
+        "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+        "excerpt": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "d6f8619811e2847d",
+        "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-25T18:00:00Z",
+        "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
+        "excerpt": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
       {
         "id": "ebf3dcc61c6ef780",
         "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
@@ -1683,78 +1743,6 @@
           "Blockchain",
           "Infrastructure"
         ]
-      },
-      {
-        "id": "5670665788bcca93",
-        "title": "Cournot Raises $5M to Build AI-Native Oracle for Verifiable Intelligence",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-26T14:26:22Z",
-        "url": "https://decrypt.co/384036/cournot-raises-5m-to-build-ai-native-oracle-for-verifiable-intelligence",
-        "excerpt": "The startup uses AI to interpret real-world events for onchain apps and agents, recording evidence and reasoning so outcomes can be audited.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "4c9796086999371a",
-        "title": "Nasdaq exec pushes for common EU rules on tokenized securities",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-26T13:47:56Z",
-        "url": "https://cointelegraph.com/news/nasdaq-exec-eu-wide-legal-framework-tokenized-securities",
-        "excerpt": "Nasdaq’s Roland Chai backed exploring common EU rules for tokenized securities and said its Swedish subsidiary had applied for a DLT license.",
-        "tags": [
-          "Blockchain",
-          "Policy"
-        ]
-      },
-      {
-        "id": "614f6e2440fdd629",
-        "title": "Ethereum Foundation backs Keccak-256 to counter quantum, AI threats",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-25T18:54:51Z",
-        "url": "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats",
-        "excerpt": "Ethlabs co-founder Julian Ma told Cointelegraph that AI poses a more immediate threat as Ethereum prepares for one of its biggest security overhauls since the Merge.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "f8415f48b060a2ca",
-        "title": "'This time actually seems different': Crypto veterans brace for more pain as bitcoin tumbles",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-25T17:38:33Z",
-        "url": "https://www.coindesk.com/markets/2026/11/25/this-time-actually-seems-different-crypto-veterans-brace-for-more-pain-as-bitcoin-tumbles",
-        "excerpt": "Crypto sentiment is near rock bottom, but Galaxy sees room for a deeper slide and even longtime crypto bulls are wary of buying amid fears of AI and quantum computing.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "84f6ca28847b2a34",
-        "title": "Bitcoin falls toward $57K amid US tariff fears, hot PCE data as Nasdaq drops 4%",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-25T17:33:22Z",
-        "url": "https://cointelegraph.com/markets/bitcoin-falls-57k-us-tariff-pce-data-nasdaq-drops",
-        "excerpt": "The prospect of higher US tariffs and hotter-than-expected PCE inflation weighed on Bitcoin, crypto and stocks on Wednesday.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "4a2e63ff8c795546",
-        "title": "Elon Musk’s X Wins Court Judgment Against Alleged Bitcoin Bot Farm Operators",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-25T17:16:02Z",
-        "url": "https://decrypt.co/383985/elon-musk-x-court-judgment-bitcoin-bot-farm-operators",
-        "excerpt": "London’s High Court entered a default judgment against Vivek Kumar Sen and Zamyang Sherpa after they failed to respond, though damages, which X estimates at over £207,000, won’t be set until a later hearing.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
       }
     ],
     "defi": [
@@ -2704,42 +2692,6 @@
         "tags": [
           "DeFi",
           "Stablecoins"
-        ]
-      },
-      {
-        "id": "c6e9c54f628fe5ec",
-        "title": "UK Regulator Cites Binance Hack as It Plans Tougher DeFi Rules Than US and EU: Report",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-26T11:50:23Z",
-        "url": "https://decrypt.co/384027/uk-regulator-cites-binance-hack-as-it-plans-tougher-defi-rules-than-us-and-eu-report",
-        "excerpt": "The FCA plans to require DeFi platforms to be authorized and to keep regulated exchanges from routing UK retail trades to them.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "17fc3c0a02bad295",
-        "title": "Bitcoin price eyes $61K as Talos warns of thin Thanksgiving liquidity",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-26T11:22:59Z",
-        "url": "https://cointelegraph.com/markets/bitcoin-price-talos-warns-thin-thanksgiving-liquidity",
-        "excerpt": "Bitcoin joined US stock futures in a modest relief rally as Talos questioned crypto demand and the broader outlook for the AI trade.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "7a7e9162d337abb5",
-        "title": "Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-26T11:17:22Z",
-        "url": "https://www.coindesk.com/markets/2026/11/26/bitcoin-little-changed-defi-tokens-lead-the-bounce-as-u-s-marks-thanksgiving",
-        "excerpt": "Bitcoin is holding near $60,800 after rebounding from Wednesday's $57,500 low, while DeFi and infrastructure tokens are gaining nearly twice as much.",
-        "tags": [
-          "DeFi",
-          "Markets"
         ]
       }
     ]

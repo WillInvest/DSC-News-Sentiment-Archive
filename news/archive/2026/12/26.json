@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-26T16:17:04.731703Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "c4ed1b349a0b157c",
+        "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-26T12:30:00Z",
+        "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+        "excerpt": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats it.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "c4ae8b732491429f",
+        "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-26T02:00:00Z",
+        "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+        "excerpt": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in northern Hokkaido.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "84ec3688fed330a7",
+        "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-25T21:50:46Z",
+        "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+        "excerpt": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "26952717b78c06fb",
+        "title": "The 10 Most-Hyped Crypto Projects of 2026",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-25T18:01:02Z",
+        "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+        "excerpt": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "d6f8619811e2847d",
+        "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-25T18:00:00Z",
+        "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
+        "excerpt": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "2041e4b0214897b3",
+        "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-25T15:00:00Z",
+        "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+        "excerpt": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-25T13:33:38Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "7663cd2aaea3b3c8",
+        "title": "US Treasury finalizes rules for state oversight of stablecoins",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-24T10:56:22Z",
+        "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+        "excerpt": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "ed79ab177e791c23",
+        "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-24T04:27:05Z",
+        "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
+        "excerpt": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "da40a427a2d4f219",
+        "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-23T17:14:51Z",
+        "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
+        "excerpt": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
