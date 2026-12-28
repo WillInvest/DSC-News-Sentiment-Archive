@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-28T20:46:26.361199Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "0254a14458dd6895",
+        "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-28T20:34:24Z",
+        "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+        "excerpt": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "d98ab77fbea3eead",
+        "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-28T19:40:06Z",
+        "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base",
+        "excerpt": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "b4307e3c3180f969",
+        "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-28T19:17:10Z",
+        "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
+        "excerpt": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "cb2f02cf6f4d5b8f",
+        "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-28T17:50:47Z",
+        "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+        "excerpt": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "39a56cec5f2a06b0",
+        "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-28T16:58:01Z",
+        "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+        "excerpt": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left its control.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-28T13:30:05Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "1bd052dd2b67600c",
+        "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-28T12:01:03Z",
+        "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+        "excerpt": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "1d638d5308db5b32",
+        "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-26T18:00:00Z",
+        "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
+        "excerpt": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "2041e4b0214897b3",
+        "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-25T15:00:00Z",
+        "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+        "excerpt": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "de118dbc56aeeeea",
+        "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-23T14:34:13Z",
+        "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+        "excerpt": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      }
+    ]
+  }
+}

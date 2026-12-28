@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-27T16:55:44.696290Z",
+  "generatedAt": "2026-12-28T20:46:26.361199Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "0254a14458dd6895",
+        "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-28T20:34:24Z",
+        "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+        "excerpt": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said.",
+        "tags": [
+          "Blockchain",
+          "Policy"
+        ]
+      },
+      {
+        "id": "d98ab77fbea3eead",
+        "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-28T19:40:06Z",
+        "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base",
+        "excerpt": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "b4307e3c3180f969",
+        "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-28T19:17:10Z",
+        "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
+        "excerpt": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "cb2f02cf6f4d5b8f",
+        "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-28T17:50:47Z",
+        "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+        "excerpt": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "39a56cec5f2a06b0",
+        "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-28T16:58:01Z",
+        "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+        "excerpt": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left its control.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
       {
         "id": "949d0018424b12b8",
         "title": "The West is building walls. Build your plan B first",
@@ -1611,129 +1671,21 @@
           "Blockchain",
           "Security"
         ]
-      },
-      {
-        "id": "616054a601b7226e",
-        "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-28T19:06:11Z",
-        "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-        "excerpt": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "3c79ad2c7d818807",
-        "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-28T14:00:00Z",
-        "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-        "excerpt": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "65731b326ec02ce3",
-        "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-28T13:02:18Z",
-        "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-        "excerpt": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "221acd73b8e36428",
-        "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-28T10:31:00Z",
-        "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation",
-        "excerpt": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment.",
-        "tags": [
-          "Blockchain",
-          "Policy"
-        ]
-      },
-      {
-        "id": "fb9a5a4d07c123a2",
-        "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-28T09:32:51Z",
-        "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-        "excerpt": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "d8103174a078fb56",
-        "title": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-27T21:46:03Z",
-        "url": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
-        "excerpt": "The ChatGPT maker’s counterclaims flip the script on a dispute Apple started in July, alleging the iPhone maker took its trade secrets and pressured shared hardware suppliers to freeze it out of the AI-device race.",
-        "tags": [
-          "Blockchain",
-          "Policy"
-        ]
-      },
-      {
-        "id": "a2cbc06628b6a45b",
-        "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-27T19:23:00Z",
-        "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion",
-        "excerpt": "CryptoQuant data shows Bitcoin whales are breaking with historical fourth-quarter selling patterns despite a market downturn.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "81c196ebd4da4663",
-        "title": "$7 Billion in Bitcoin Options Just Expired: Here’s What It Means",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-27T18:16:03Z",
-        "url": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-        "excerpt": "Bitcoin’s largest options expiry this month comes as traders increasingly seek protection against further losses, with some hedging against a potential drop to $40,000 before the end of the year.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "57259390ba1a0b7f",
-        "title": "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-27T17:43:29Z",
-        "url": "https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data",
-        "excerpt": "The intrusion at Cloud One, discovered during a system upgrade, has prompted a Cyber Command damage assessment and disrupted the platform that runs air-defense radar feeds, munitions tracking and personnel data.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "7dfe7a0d3a68eb3a",
-        "title": "China sets March 2027 rollout for blockchain identity regulations",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-27T17:37:23Z",
-        "url": "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations",
-        "excerpt": "China has issued new regulations governing blockchain-based digital identities, setting rules for cross-platform verification and data privacy.",
-        "tags": [
-          "Blockchain",
-          "Policy"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "1bd052dd2b67600c",
+        "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-28T12:01:03Z",
+        "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+        "excerpt": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
       {
         "id": "1d638d5308db5b32",
         "title": "US crypto regulation: The year in review and what’s at stake in 2027",
@@ -2605,30 +2557,6 @@
         "publishedAt": "2026-11-29T13:18:00Z",
         "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts",
         "excerpt": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.",
-        "tags": [
-          "DeFi",
-          "Markets"
-        ]
-      },
-      {
-        "id": "b75c6793cf9b6411",
-        "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-28T17:01:02Z",
-        "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-        "excerpt": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "4b2fcb6e57982c1b",
-        "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-27T21:15:29Z",
-        "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf",
-        "excerpt": "The addition comes as US spot investment products tracking Hyperliquid’s native token reach $266.5 million in assets under management.",
         "tags": [
           "DeFi",
           "Markets"
