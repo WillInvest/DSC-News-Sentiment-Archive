@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-28T20:46:26.361199Z",
+  "generatedAt": "2026-12-29T17:55:23.425514Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "e67907d179a8dcde",
+        "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T17:41:49Z",
+        "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+        "excerpt": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "16453189a073c7e9",
+        "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-29T12:58:52Z",
+        "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+        "excerpt": "The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "c93b1df4d94e5abe",
+        "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T12:11:54Z",
+        "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+        "excerpt": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "7809cee1fec9b3f9",
+        "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-29T12:01:04Z",
+        "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+        "excerpt": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "e92d5dd1873b1ba2",
+        "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T11:00:20Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts",
+        "excerpt": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
       {
         "id": "0254a14458dd6895",
         "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
@@ -1635,45 +1695,57 @@
           "Blockchain",
           "Security"
         ]
-      },
-      {
-        "id": "72ed4f0f1ae9231e",
-        "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-        "source": "Decrypt",
-        "publishedAt": "2026-11-29T17:01:02Z",
-        "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-        "excerpt": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "a136ac017b646cbe",
-        "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-        "source": "CoinDesk",
-        "publishedAt": "2026-11-29T12:43:57Z",
-        "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
-        "excerpt": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "368575f5d547d824",
-        "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-29T10:38:00Z",
-        "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain",
-        "excerpt": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "7cebd76a192a6789",
+        "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T16:52:31Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+        "excerpt": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "39edafc21d36ed46",
+        "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-29T16:34:37Z",
+        "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+        "excerpt": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "389388cc33fc122a",
+        "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T15:00:00Z",
+        "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+        "excerpt": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "1598a839431d347e",
+        "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T13:46:45Z",
+        "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
+        "excerpt": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
       {
         "id": "1bd052dd2b67600c",
         "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
@@ -2548,18 +2620,6 @@
         "tags": [
           "DeFi",
           "Stablecoins"
-        ]
-      },
-      {
-        "id": "2a8741beb8da484b",
-        "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-11-29T13:18:00Z",
-        "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts",
-        "excerpt": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.",
-        "tags": [
-          "DeFi",
-          "Markets"
         ]
       }
     ]

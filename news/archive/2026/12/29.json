@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-29T17:55:23.425514Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "e67907d179a8dcde",
+        "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T17:41:49Z",
+        "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+        "excerpt": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "16453189a073c7e9",
+        "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-29T12:58:52Z",
+        "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+        "excerpt": "The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "c93b1df4d94e5abe",
+        "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T12:11:54Z",
+        "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+        "excerpt": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "7809cee1fec9b3f9",
+        "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-29T12:01:04Z",
+        "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+        "excerpt": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "e92d5dd1873b1ba2",
+        "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T11:00:20Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts",
+        "excerpt": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "7cebd76a192a6789",
+        "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T16:52:31Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+        "excerpt": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "39edafc21d36ed46",
+        "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-29T16:34:37Z",
+        "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+        "excerpt": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
+        "tags": [
+          "DeFi",
+          "Lending"
+        ]
+      },
+      {
+        "id": "389388cc33fc122a",
+        "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T15:00:00Z",
+        "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+        "excerpt": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "1598a839431d347e",
+        "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T13:46:45Z",
+        "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
+        "excerpt": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-29T13:28:28Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
