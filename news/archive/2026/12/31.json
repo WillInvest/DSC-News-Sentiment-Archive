@@ -1,0 +1,131 @@
+{
+  "generatedAt": "2026-12-31T17:51:29.297222Z",
+  "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
+  "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
+  "sections": {
+    "blockchain": [
+      {
+        "id": "ee7995949113dcda",
+        "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-31T17:32:01Z",
+        "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session",
+        "excerpt": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "fc153bf3fc8d3f98",
+        "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-31T16:59:29Z",
+        "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+        "excerpt": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "4cb654306c0a3155",
+        "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-31T16:02:46Z",
+        "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+        "excerpt": "The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "e3b15d1d4c3c5c80",
+        "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-31T16:01:03Z",
+        "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+        "excerpt": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "f786b77c465437a8",
+        "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-31T12:40:29Z",
+        "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents",
+        "excerpt": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      }
+    ],
+    "defi": [
+      {
+        "id": "01b36aa9387d9d20",
+        "title": "Here’s what happened in crypto today",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-31T14:10:18Z",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+        "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "05384c6ded5792f5",
+        "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-30T19:38:27Z",
+        "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout",
+        "excerpt": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "90ccf90ded0f3b51",
+        "title": "New York says new stablecoin regime meets GENIUS Act standards",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-30T16:47:55Z",
+        "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+        "excerpt": "The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "e8e32502a744c887",
+        "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-30T15:00:53Z",
+        "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+        "excerpt": "AI agents are starting to pay with stablecoins, and AI models are testing the cryptography that protects blockchains. Paul Veradittakit of Pantera Capital explains what that convergence means for 2027, makes 10 predictions and scores last year’s nine calls,…",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
+      {
+        "id": "8da4ea46fcd042a4",
+        "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-30T10:15:47Z",
+        "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+        "excerpt": "Regulators cited potential unfair advantages in search visibility and control over the emerging won-denominated stablecoin market.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      }
+    ]
+  }
+}
