@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-31T17:51:29.297222Z",
+  "generatedAt": "2027-01-01T18:08:22.647335Z",
   "archiveUrl": "https://github.com/WillInvest/DSC-News-Sentiment-Archive/tree/main/news/archive",
   "disclosure": "Automated daily digest based on linked public sources. Headlines and excerpts belong to their original publishers.",
   "sections": {
     "blockchain": [
+      {
+        "id": "2dab9e6faafe0ed4",
+        "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+        "source": "Decrypt",
+        "publishedAt": "2027-01-01T18:01:03Z",
+        "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+        "excerpt": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "28367323e9c2e425",
+        "title": "Where crypto’s biggest predictions went wrong in 2026",
+        "source": "Cointelegraph",
+        "publishedAt": "2027-01-01T17:13:39Z",
+        "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
+        "excerpt": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+        "tags": [
+          "Blockchain",
+          "Security"
+        ]
+      },
+      {
+        "id": "4b8abb9ad3f2e00d",
+        "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+        "source": "Cointelegraph",
+        "publishedAt": "2027-01-01T16:14:13Z",
+        "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry",
+        "excerpt": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "eec88dc2fe6196c0",
+        "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+        "source": "Decrypt",
+        "publishedAt": "2027-01-01T16:01:04Z",
+        "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+        "excerpt": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
+      {
+        "id": "41d597bbe4a42f78",
+        "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+        "source": "Cointelegraph",
+        "publishedAt": "2027-01-01T13:33:03Z",
+        "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+        "excerpt": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+        "tags": [
+          "Blockchain",
+          "Infrastructure"
+        ]
+      },
       {
         "id": "ee7995949113dcda",
         "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
@@ -1683,69 +1743,45 @@
           "Blockchain",
           "Infrastructure"
         ]
-      },
-      {
-        "id": "441b227ff2c836cc",
-        "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-02T07:03:17Z",
-        "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-        "excerpt": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
-      },
-      {
-        "id": "c53ca4c3e8914587",
-        "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-02T05:16:57Z",
-        "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-        "excerpt": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "bbc950e62d6d890e",
-        "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-02T04:49:30Z",
-        "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-        "excerpt": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
-        "tags": [
-          "Blockchain",
-          "Infrastructure"
-        ]
-      },
-      {
-        "id": "2c1fa9ea90086b5b",
-        "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-01T22:21:42Z",
-        "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-        "excerpt": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
-        "tags": [
-          "Blockchain",
-          "Policy"
-        ]
-      },
-      {
-        "id": "8d80052b2f9d3ced",
-        "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
-        "source": "Decrypt",
-        "publishedAt": "2026-12-01T19:36:03Z",
-        "url": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
-        "excerpt": "Canadian authorities may temporarily shut down public services to patch security vulnerabilities as investigators assess the damage from suspected AI-assisted cyberattacks.",
-        "tags": [
-          "Blockchain",
-          "Security"
-        ]
       }
     ],
     "defi": [
+      {
+        "id": "36e8c194ffa0c784",
+        "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+        "source": "Decrypt",
+        "publishedAt": "2027-01-01T14:01:03Z",
+        "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+        "excerpt": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "6e6410fe6f8b9c09",
+        "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+        "source": "Decrypt",
+        "publishedAt": "2026-12-31T18:01:03Z",
+        "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+        "excerpt": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+        "tags": [
+          "DeFi",
+          "Markets"
+        ]
+      },
+      {
+        "id": "f009fdc9ce4cdf3a",
+        "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-31T18:00:00Z",
+        "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027",
+        "excerpt": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+        "tags": [
+          "DeFi",
+          "Stablecoins"
+        ]
+      },
       {
         "id": "05384c6ded5792f5",
         "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
@@ -2593,54 +2629,6 @@
         "publishedAt": "2026-12-02T20:18:37Z",
         "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed",
         "excerpt": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "02eb6900a2b1ce9d",
-        "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-        "source": "Decrypt",
-        "publishedAt": "2026-12-02T17:06:03Z",
-        "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
-        "excerpt": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
-        "tags": [
-          "DeFi",
-          "Lending"
-        ]
-      },
-      {
-        "id": "1a99e69d12fe673c",
-        "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-02T16:00:00Z",
-        "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-        "excerpt": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators should ask before…",
-        "tags": [
-          "DeFi",
-          "Stablecoins"
-        ]
-      },
-      {
-        "id": "e62063e395bcbed6",
-        "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-        "source": "CoinDesk",
-        "publishedAt": "2026-12-02T04:39:13Z",
-        "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-        "excerpt": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
-        "tags": [
-          "DeFi",
-          "Lending"
-        ]
-      },
-      {
-        "id": "6542839139bec9a7",
-        "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-        "source": "Cointelegraph",
-        "publishedAt": "2026-12-01T22:25:41Z",
-        "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
-        "excerpt": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.",
         "tags": [
           "DeFi",
           "Stablecoins"
